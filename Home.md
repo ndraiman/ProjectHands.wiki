@@ -1,0 +1,3 @@
+# Welcome to the ProjectHands wiki!
+
+[![Join the chat at https://gitter.im/Nexxado/ProjectHands](https://badges.gitter.im/Nexxado/ProjectHands.svg)](https://gitter.im/Nexxado/ProjectHands?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
