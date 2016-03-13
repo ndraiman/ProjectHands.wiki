@@ -5,14 +5,17 @@
 * Ihab Zhaika - [ihabZhaika](https://github.com/ihabZhaika)
 * Dan Draiman - [DDraiman1990](https://github.com/DDraiman1990)
 * Netanel Draiman - [Nexxado](https://github.com/Nexxado)
+
 <hr/>
 
 ### Team Diversity
 Students of various nationalities 
+
 <hr/>
 
 ### Client
 Project 'Hands' - a non-profit organization - [Facebook page](https://www.facebook.com/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%99%D7%93%D7%99%D7%99%D7%9D-1498261200461010)
+
 <hr/>
 
 ### Team Values
@@ -38,6 +41,7 @@ Examples of unacceptable behavior by participants include:
     * Publishing others' private information, such as a physical or electronic address, without explicit permission
     * Other conduct which could reasonably be considered inappropriate in a professional setting
 This Code of Conduct is adapted from the [Contributor Covenant, version 1.4](http://contributor-covenant.org/version/1/4.)
+
 <hr/>
 
 ### Team Communication
