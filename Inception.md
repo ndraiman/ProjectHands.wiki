@@ -39,3 +39,4 @@ Mean Stack:
 Following Google's [JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
 
 ### Initial Architecture
+![alt Architecture](https://raw.githubusercontent.com/Nexxado/ProjectHands/master/Architecture.jpg)
