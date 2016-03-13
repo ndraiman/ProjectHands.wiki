@@ -1,7 +1,14 @@
 # Project Inception / Planning Page
 
 ### Process
+We use a hybrid of waterfall and Scrum processes, putting out a product prototype every sprint and getting feedback from the client.
+> specific details have yet to be determined & will be updated soon.
+
 ### Initial Feature List
+* Volunteer Sign-up.
+* Project Team Leader - Document Renovations.
+* Chat room per Renovation project. 
+
 ### Initial Planning
 ### Risk Management
 |    |Risk    | Severity | Response |
@@ -13,8 +20,20 @@
 <hr/>
 ## Development
 
-###  Tools
+### Tools
+Mean Stack:
+* MongoDB
+* ExpressJS
+* AngularJS
+* NodeJS
+
 ### Deployment
+[Microsoft Azure](https://azure.microsoft.com)
+
 ### Version Control
+[Github repo](https://github.com/Nexxado/ProjectHands)
+
 ### Coding Convention
+Following Google's [JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
+
 ### Initial Architecture
