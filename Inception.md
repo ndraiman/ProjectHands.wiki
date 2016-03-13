@@ -8,7 +8,9 @@ We use a hybrid of waterfall and Scrum processes, putting out a product prototyp
 * Volunteer Sign-up.
 * Project Team Leader - Document Renovations.
 * Chat room per Renovation project. 
-
+* Navigation and location on map for the each Renovation project
+* showcase for the tools the the organization have in their inventory  
+ 
 ### Initial Planning
 ### Risk Management
 |    |Risk    | Severity | Response |
