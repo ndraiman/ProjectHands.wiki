@@ -1,10 +1,10 @@
 # Team Page
 
 ### Team Members
-* Ruby Lichtenstein - [RubyLichtenstein](https://github.com/RubyLichtenstein)
-* Ihab Zhaika - [ihabZhaika](https://github.com/ihabZhaika)
-* Dan Draiman - [DDraiman1990](https://github.com/DDraiman1990)
-* Netanel Draiman - [Nexxado](https://github.com/Nexxado)
+* Ruby Lichtenstein - <a href="https://github.com/RubyLichtenstein" target="_blank">RubyLichtenstein</a>
+* Ihab Zhaika - <a href="https://github.com/ihabZhaika" target="_blank">ihabZhaika</a>
+* Dan Draiman - <a href="https://github.com/DDraiman1990" target="_blank">DDraiman1990</a>
+* Netanel Draiman - <a href="https://github.com/Nexxado" target="_blank">Nexxado</a>
 
 <hr/>
 
@@ -14,8 +14,7 @@ Students of various nationalities
 <hr/>
 
 ### Client
-Project 'Hands' - a non-profit organization - [Facebook page](https://www.facebook.com/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%99%D7%93%D7%99%D7%99%D7%9D-1498261200461010)
-
+Project 'Hands' - a non-profit organization - <a href="https://www.facebook.com/%D7%A4%D7%A8%D7%95%D7%99%D7%A7%D7%98-%D7%99%D7%93%D7%99%D7%99%D7%9D-1498261200461010" target="_blank">Facebook page</a>
 <hr/>
 
 ### Team Values
@@ -40,9 +39,8 @@ Examples of unacceptable behavior by participants include:
     * Public or private harassment
     * Publishing others' private information, such as a physical or electronic address, without explicit permission
     * Other conduct which could reasonably be considered inappropriate in a professional setting
-This Code of Conduct is adapted from the [Contributor Covenant, version 1.4](http://contributor-covenant.org/version/1/4.)
-
+This Code of Conduct is adapted from the <a href="http://contributor-covenant.org/version/1/4" target="_blank">Contributor Covenant, version 1.4</a>.
 <hr/>
 
 ### Team Communication
-We discuss issues and development mainly through our [Gitter channel](https://gitter.im/Nexxado/ProjectHands).
+We discuss issues and development mainly through our <a href="https://gitter.im/Nexxado/ProjectHands" target="_blank">Gitter channel</a>.
