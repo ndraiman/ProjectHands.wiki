@@ -30,13 +30,12 @@ Mean Stack:
 * NodeJS
 
 ### Deployment
-[Microsoft Azure](https://azure.microsoft.com)
+<a href="https://azure.microsoft.com" target="_blank">Microsoft Azure</a>
 
 ### Version Control
-[Github repo](https://github.com/Nexxado/ProjectHands)
+<a href="https://github.com/Nexxado/ProjectHands" target="_blank">Github repo</a>
 
 ### Coding Convention
-Following Google's [JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml)
-
+Following Google's <a href="https://google.github.io/styleguide/javascriptguide.xml" target="_blank">JavaScript Style Guide</a>
 ### Initial Architecture
 ![alt Architecture](https://github.com/Nexxado/ProjectHands/raw/master/documents/Architecture.jpg)
