@@ -1,28 +1,36 @@
-#SRS - Software Requirements Specification
+# SRS - Software Requirements Specification
  
-Table of Contents
-=================
+## Project Information
+* Name: Project 'Hands'
+* Team
+  * Netanel Draiman
+  * Dan Draiman
+  * Ihab Zhaika
+  * Ruby Lichtenstein
 
+### Related Documents
+* [Statement of Work](https://github.com/Nexxado/ProjectHands/raw/master/documents/Statement.of.Work.pdf)
+* [Project Inception](../inception)
+
+<hr/>
+
+## Table of Contents
   * [Introduction](#introduction)
     * [Goal](#goal)
     * [Scope](#scope)
     * [Glossary](#glossary)
     * [Overview](#overview)
-  * [Use Cases](#usecases)
-    * [Actor & Stakeholer Table](#actorastakeholertable)
-    * [Main Use-case diagrams](#mainucdiagrams)
-    * [Use-case 1](#uc1)
-    * [Use-case 2](#uc2)
-  * [User Stories](#userstories)
-  * [Requirements](#requirements)
-    * [Hardware Requirements](#hardware)
-    * [Software Requirements](#software) 
-    * [Additional Requirements](#additionalrequirements)
-  * [User Interface Prototype](#prototype)
-
- 
- 
-## SRS External Document
+  * [Use Cases](#use-cases)
+    * [Actor & Stakeholder Table](#actor-and-stakeholder-table)
+    * [Main Use-case diagrams](#main-use-case-diagrams)
+    * [Use-case 1](#use-case-1)
+    * [Use-case 2](#use-case-2)
+  * [User Stories](#user-stories)
+  * [Other / Non-functioanl Requirements](#other--non-functioanl-requirements)
+    * [Hardware Requirements](#hardware-requirements)
+    * [Software Requirements](#software-requirements) 
+    * [Additional Requirements](#additional-requirements)
+  * [User Interface Prototype](#user-interface-prototype)
 
 
 ## Introduction
@@ -127,7 +135,7 @@ The rest of the document contains:
 
 ### Main Use-case Diagrams 
 
-Link Main Use-Case diagram
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/main-use-case-diagram.png|alt=main-uc-diagram]]
 
 <hr/>
 
