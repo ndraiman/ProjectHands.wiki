@@ -1,4 +1,4 @@
-# SRS - Software Requirements Specification
+# Software Requirements Specification
  
 ## Project Information
 * Name: Project 'Hands'
