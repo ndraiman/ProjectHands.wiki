@@ -25,146 +25,178 @@ Table of Contents
 ## SRS External Document
 
 
-## <a name="introduction">Introduction</a> 
+## Introduction
 
-#### <a name="goal">Goal</a> 
+### Goal
 
-התוכנה תייעל תנהל ותתעד את עבודת השיפוצים אותם הארגון מבצע
-</br>
-##### תיעוד
+The application will allow the organization to document and manage Renovation Projects in an easy, user-friendly and efficient way.
+
+In addition, the application will have an option to export data into an external file.
+
+### Documentation Parameters
  
- * כמות המתנדבים
- * שמות המתנדבים
- * כמה שעות ארך השיפוץ
- * כמה כסף הושקע
- * מה בוצע במסגרת השיפוץ
- * הכתובת
- * הגורם שהפנה לאותה דירה
+ * Amount of volunteers
+ * Volunteers' details
+ * Renovation project duration
+ * Amount of money invested
+ * What was renovated in the scope of the project
+ * Renovation site address and details
+ * Referrer to the renovation site
 
-##### ניהול צוותים
+### Renovation Team Management
 
-לכל צוות יהיה חדר צאט שבו יוכלו המתנדבים לתקשר כאשר בנוסף יהיו הודעות נעוצות שבהן יפורטו הכלים הנדרשים, אישור הגעה של מתנדבים, ניהול רשימת משימות, לוח זמנים ועוד.
+* Team chat room - per renovation team
+    * Pin important information
+    * Allow private messages ("Whisper")
+* Team members' RSVP status
+* Task list management and task assignment
+* Required tools list
+* Project schedule
 
 <hr/>
 
-#### <a name="scope">Scope</a> 
-</br>
-התוכנה תפעל במודל שרת-לקוח  </br>
-צד השרת יספק את שמירת המידע במסד נתונים, מערכת צ'אט, אימות משתמשים.</br>
-צד הלקוח יספק גישה למערכת, תצוגה של לו"ז השיפוצים, מידע על כל שיפוץ, מידע על המתנדבים.</br>
-כאשר לצד הלקוח יהיו שלשה חלקים </br>
- *  ממשק תיעוד שאליו תהיה כניסה של המנהל בלבד שבו ישמרו הפרטים על כל ההתנדבויות והשיפוצים </br> 
- *  ממשק רישום שבו מתנדב חדש יוכל להציע את עצמו להתנדבות ובו יפרט את כישוריו את זמינותו ואת מיקומו </br>
- *  ממשק ניהול שיפוץ שבו יהיה הצאט עצמו ומידע על המיקום השיפוץ הכלים ועוד </br>
+## Scope
+
+The application will be designed in Server-Client model
+
+### Back-End
+* Data persistence using a Database
+* Chat system
+* User verification
+* User permissions (Admin, Team Manager, Volunteer, Guest)
+
+### Front-End
+* Calendar view showing all the scheduled projects
+* User Signup system
+* User Login system
+* User profile (private \ public)
+* View project information
+* Chat system
+* [Team Manager] Update project information
+
  
-**גבולות המערכת**    
+### System Limitations    
  
- *  לא יהיו מפות מוטמעות במרכת עצמה אלא רק לינק למיקום </br>
- *  לא תהיה אפשרות להעברת כספים (למשל כדי לקנות כלים) </br>
- *  המוצר יעבוד בטכנולוגית web  וזה דורש שכל המתנדבים חייבים להיות עם  smartphone  שמחובר לרשת </br>
+ * No money transfers (e.g. buying tools and construction materials)
+ * No file transfers
+ * System access requires devices capable of running web applications (e.g. smartphones, laptops etc)
  
-**ביצועים ואמינות**
  
- * אנו משתמשים בטכנולוגיות ובסיפריות העדכניות ביותר עם דגש על ביצועים ואמינות .
+### Performance and Reliability
+ 
+ * User information will be accessible either to all registered users or only to site admin (depends on user preferences)
+ * The application will be optimized for mobile devices as well as desktop/laptop computers
 
 <hr/>
 
-#### <a name="glossary">Glossary</a>  
+## Glossary
 
 
-|    |    |   | 
+|    |  Term  |  Description | 
 |----|----------------|-------|
-| 1  | Volunteer  |    איש שמתנדב לעבוד בלי שכר | 
-| 2 | Renovation Manager  |מנהל המוסד והאתר והוא משבץ Volunteer לפרויקט שיפוץ  | 
-| 3 | Renovation Owner |  מקום שנדרש לשפץ אותו | 
-| 4 | Employees Place |   בעל הדירה/הבית אותו משפצים | 
-
+| 1  | Volunteer  | A user with permission to join projects | 
+| 2 | Tean Manager  |  A user with all of volunteer's permissions as well as permissions to assign volunteers to project and updated project info | 
+| 3 | Renovation Site |  Address and Info of the project site | 
+| 4 | Owner |  Owner of the apartment/building of the renovation site  | 
 
 <hr/>
 
+## Overview
 
-#### <a name="overview">Overview</a> 
+The rest of the document contains:
+* Use-Case diagrams
+* User Stories
+* Other / Non-functioanl Requirements
+* User Interface Prototype
+* Requirements Table **(optional)**
 
-בהמשך יפורטו תרחישי שימוש 
-</br>
-כולל דיאגרמות מפורטות של שימושים במערכת 
-</br>
-תרחישי שימוש פורמאלים וסיכונים וסיפורי שימוש 
-
-
-## <a name="usecases">Use Cases</a>
+## Use Cases
  
 
-#### <a name="actorastakeholertable">Actor & Stkeholer Table</a> 
+### Actor and Stakeholder Table
 
-|    |player name     | Goals | 
-|----|----------------|-------|
-| 1  | Volunteer  |  הרשמה למערכת, הרשמה לשיפוצים עתידיים. | 
-| 2 | Renovation Manager  | ניהול מאגר השיפוצים והשמת המתנדבים לשיפוץ | 
-| 3 | Renovation Owner | קבלת עדכון על תהליך השיבוץ |  
-| 4 | Employees seeker | לחפש עובדים להעסקה |  
-
-
-<hr/>
-
-
-#### <a name="mainucdiagrams">Main Use-case Diagrams</a> 
-
-
-![uml_d](https://github.com/Nexxado/ProjectHands/blob/master/documents/uml-d.png)
+|   | Actor          | Interests | 
+|---|----------------|-----------|
+| 1 | Volunteer      | System signup, project signup | 
+| 2 | Team Manager   | Managing projects pool and assigning volunteers to projects | 
+| 3 | Owner          | Have his house/apartment renovated |  
+| 4 | Guest          | Can view homepage containing organization information and can send sign up form to become a volunteer |
 
 <hr/>
 
 
-#### <a name="uc1">UC 1</a> 
+### Main Use-case Diagrams 
 
-|    |                |       | 
-|----|----------------|-------|
-| main player                      |   | | 
-| goal                             |   | | 
-| scope                            |   | | 
-| Description                      |   | | 
-| Trigger                          |   | | 
-| Prerequisites                    |   | | 
-| Successful completion conditions |   | | 
-| Failure end conditions           |   | | 
-| Scenario major success           |   | | 
-| Extensions ( errors )            |   | | 
-| Alternative scenarios            |   | | 
- 
+Link Main Use-Case diagram
 
 <hr/>
 
 
-#### <a name="uc2">UC 2</a> 
+### Use-Case 1 
 
-|    |                |       | 
-|----|----------------|-------|
-| main player                      |   | | 
-| goal                             |   | | 
-| scope                            |   | | 
-| Description                      |   | | 
-| Trigger                          |   | | 
-| Prerequisites                    |   | | 
-| Successful completion conditions |   | | 
-| Failure end conditions           |   | | 
-| Scenario major success           |   | | 
-| Extensions ( errors )            |   | | 
-| Alternative scenarios            |   | | 
- 
-## <a name="userstories">User Stories</a>  
+|  Subject  |   Description        |      
+|-----------|----------------------|-------|
+| Scenario Name                    | User Sign-up |
+| Main Actor                       | Guest  | 
+| Goal                             | Request to join the organization as a volunteer  | 
+| Scope                            | Sign-up system  | 
+| Description                      | A Guest will be able to request to join the organization as a volunteer. To do so, he must fill out a sign-up form and wait for approval  | 
+| Trigger                          | Filling and Submitting a Sign-Up form  | 
+| Prerequisites                    | None  | 
+| Successful completion conditions | Form sent for review by Admin/Manager  | 
+| Failure end conditions           | Missing required form parameters, Form failed to send  | 
+| Scenario major success           | <ol><li>Guest presses "Sign-Up" button</li><li>Fills form with all the required parameters</li><li>Submits Form</li><li>Form sent successfully</li><li>Show explanation that sign-up requires approval and takes time</li></ol>  | 
+| Extensions ( errors )            | Connection problem while submitting form  | 
 
-##  <a name="requirements">Requirements</a>  
-
-#### <a name="hardware">Hardware Requirements</a>    
 <hr/>
 
-#### <a name="software">Software Requirements</a>  
+
+### Use-Case 2 
+
+|  Subject  |   Description        |      
+|-----------|----------------------|-------|
+| Scenario Name                    | Create Project |
+| Main Actor                       | Admin | 
+| Goal                             | Create project page with the project information and the assigned Team Manager | 
+| Scope                            | System, Admin User, Team Manager User | 
+| Description                      | Admin will fill out a Project Creation Form and Sumbit it to create a new Project in the system   | 
+| Trigger                          | Filling and Submitting a Project Creation Form  | 
+| Prerequisites                    | Must be logged in as an Admin User  | 
+| Successful completion conditions | Project was created and added to System  | 
+| Failure end conditions           | Missing required form parameters, Form failed to send  | 
+| Scenario major success           | <ol><li>Admin presses "Create New Project" button</li><li>Fills form with all the required parameters</li><li>Submits Form</li><li>Form sent successfully</li><li>Loads Project Info page for review</li></ol>  | 
+| Extensions ( errors )            | Connection problem while submitting form  | 
+
+## User Stories 
+
+|   | User Story | Short Description |
+|---|--------------------|-----------|
+| 1 | Volunteer Login    | As a Volunteer, i wish to log into the system and view the projects im assigned to. |
+| 2 | Create New Project | As Admin, i would like to create a new project info page to represent a renovation project that was referred to me. |
+| 3 | Security           | All the personal information will be protected by a login system |
+
 <hr/>
 
-#### <a name="additionalrequirements">Additional Requirements</a>  
-<hr/>
+## Other / Non-functioanl Requirements
 
-## <a name="prototype">User Interface Prototype</a>   
+### Hardware Requirements
+* Server
+* Device with Web Accessibility
 
+### Software Requirements
+* MongoDB
+* ExpressJS
+* AngularJS
+* NodeJS
+* Twitter Bootstrap
+* Web Development IDE (e.g. Brackets, Atom, Webstorm)
+
+### Additional Requirements
+* User friendly interface
+* Protect sensitive user information
+* Data export to external file
+
+## User Interface Prototype
+
+=( °w° )= why not zoidberg?
  
