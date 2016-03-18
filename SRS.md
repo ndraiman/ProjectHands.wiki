@@ -103,7 +103,7 @@ The application will be designed in Server-Client model
 |    |  Term  |  Description | 
 |----|----------------|-------|
 | 1  | Volunteer  | A user with permission to join projects | 
-| 2 | Tean Manager  |  A user with all of volunteer's permissions as well as permissions to assign volunteers to project and updated project info | 
+| 2 | Team Manager  |  A user with all of volunteer's permissions as well as permissions to assign volunteers to project and updated project info | 
 | 3 | Renovation Site |  Address and Info of the project site | 
 | 4 | Owner |  Owner of the apartment/building of the renovation site  | 
 
