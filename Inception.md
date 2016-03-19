@@ -30,7 +30,7 @@ Mean Stack:
 * NodeJS
 
 ### Deployment
-<a href="https://azure.microsoft.com" target="_blank">Microsoft Azure</a>
+<a href="http://project-hands.azurewebsites.net" target="_blank">Microsoft Azure</a>
 
 ### Version Control
 <a href="https://github.com/Nexxado/ProjectHands" target="_blank">Github repo</a>
