@@ -206,5 +206,5 @@ The rest of the document contains:
 
 ## User Interface Prototype
 
-=( °w° )= why not zoidberg?
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/homepage-wireframe.png|Homepage Wireframe]]
  
