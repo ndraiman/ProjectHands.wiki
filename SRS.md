@@ -206,6 +206,8 @@ The rest of the document contains:
 
 ## User Interface Prototype
 
+#### View a [Live Prototype](https://project-hands.herokuapp.com)
+
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/homepage-wireframe.png|Homepage Wireframe]]
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/profile-proto.png|Profile Wireframe]]
  
