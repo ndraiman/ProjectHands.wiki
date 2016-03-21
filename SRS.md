@@ -144,7 +144,7 @@ The rest of the document contains:
 
 |  Subject  |   Description        |      
 |-----------|----------------------|-------|
-| Scenario Name                    | User Sign-up |
+| Scenario Name                    | Volunteer Sign-up |
 | Main Actor                       | Guest  | 
 | Goal                             | Request to join the organization as a volunteer  | 
 | Scope                            | Sign-up system  | 
@@ -172,7 +172,7 @@ The rest of the document contains:
 | Prerequisites                    | Must be logged in as an Admin User  | 
 | Successful completion conditions | Project was created and added to System  | 
 | Failure end conditions           | Missing required form parameters, Form failed to send  | 
-| Scenario major success           | <ol><li>Admin presses "Create New Project" button</li><li>Fills form with all the required parameters</li><li>Submits Form</li><li>Form sent successfully</li><li>Loads Project Info page for review</li></ol>  | 
+| Scenario major success           | <ol><li>Admin presses "Create New Project" button</li><li>Fills form with all the required parameters <ul><li>Address</li><li>Referrer</li><li>Required tools</li><li>Project duration estimation</li></ul></li><li>Submits Form</li><li>Form sent successfully</li><li>Loads Project Info page for review</li></ul>  | 
 | Extensions ( errors )            | Connection problem while submitting form  | 
 
 ## User Stories 
