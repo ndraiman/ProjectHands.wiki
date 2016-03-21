@@ -135,7 +135,7 @@ The rest of the document contains:
 
 ### Main Use-case Diagrams 
 
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/main-use-case-diagram.png|alt=main-uc-diagram]]
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/main-use-case-diagram.updated.png|alt=main-uc-diagram]]
 
 <hr/>
 
