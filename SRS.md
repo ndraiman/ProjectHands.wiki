@@ -163,7 +163,7 @@ The rest of the document contains:
 
 |  Subject  |   Description        |      
 |-----------|----------------------|-------|
-| Scenario Name                    | Create Project |
+| Scenario Name                    | Create Renovation Project |
 | Main Actor                       | Admin | 
 | Goal                             | Create project page with the project information and the assigned Team Manager | 
 | Scope                            | System, Admin User, Team Manager User | 
