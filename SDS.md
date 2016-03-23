@@ -41,6 +41,17 @@ for each class list its main responsibilities and the relation between the class
 > Describe in a few sentences how the offered design answers these requirements 
 
 ## Initial Test Plan (optional)
+> Explain which parts of the system are planned to be tested and why its enough
+Explain how those tests are going to be performed
+Describe unit testing (for individual but meaningful parts), integration testing, functionality testing, useability testing.
+Try and connect the testing to the requirements made in the SRS document.
+Explain how you're planning to follow up on errors found in the tests 
+
+> Exmaple Structure:
+* Planned Unit Testing - what is the test, test development, frequency of testing
+* Planned System Testing - same as above
+* Planned Useability / UX testing
+* How errors are going to be handled when found
 
 ---
 ---
