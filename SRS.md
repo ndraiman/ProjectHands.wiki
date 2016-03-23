@@ -10,7 +10,7 @@
 
 ### Related Documents
 * [Statement of Work](https://github.com/Nexxado/ProjectHands/raw/master/documents/Statement.of.Work.pdf)
-* [Project Inception](../inception)
+* [Project Inception](../Inception)
 
 <hr/>
 
