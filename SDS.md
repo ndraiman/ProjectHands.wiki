@@ -1,8 +1,10 @@
 # Software Design Specification
 
 ## Introduction Document Goals
+> Describe the main goals of this document's sections
 
 ## Main Product Features & Capabilities
+> List product features in planned-implementation order according to the risks involved with not implementing those features.
 
 ## Related Documentation
 
@@ -10,16 +12,44 @@
 * [User Manual](../wiki/User-Manual)
 * SDS Review Summary (link)
 
+---
+
 ## UML Modeling
+> In the following sections, for each UML diagram, need to explain each component and details on what risks does it answer for. (at least the main risks)
 
-## Deployment Diagrams
+### Deployment Diagrams
+> At least 1 UML diagram describing the physical parts of the product and the way they interact 
 
-## CRC Cards & Class Diagrams
+### CRC Cards & Class Diagrams
+> Diagram consisting of a at least 3-4 CRC cards for the main classes identified in the product
+for each class list its main responsibilities and the relation between the classes 
 
-## Behaviour : Sequence and/or State Diagrams
+> Diagram describing the main relations between the classes - detail only public methods
+
+>> * its possible the 2 diagrams will contain somewhat the same data, its 2 different methods that can complement each other
+
+### Behaviour : Sequence and/or State Diagrams
+> Sequence and\or State diagram describing the interaction between the different system's parts while performing some functionality
+
+---
 
 ## Persistence
+> Describe how data is saved in the system, how files are created and their structure.
+> If using relational DB, Provide initial planning of tables and their relations (even for MongoDB?)
 
 ## Non-functional Requirements
+> Describe in a few sentences how the offered design answers these requirements 
 
 ## Initial Test Plan (optional)
+
+---
+---
+---
+> # Not in this page:
+>> ## Risk Management
+>>> Plan a risk management plan - table containing each risk, its severity, probability, which steps were taken to avoid lower the chance, what will you do if the risk happens.
+
+>>> For **Main Risks**, deeper explanation is required and\or how the prototype for the framework helps handling this risk.
+
+>> ## User Manual
+>>> Provide at least main Chapters for the user manual document
