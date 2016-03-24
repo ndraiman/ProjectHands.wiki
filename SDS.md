@@ -3,8 +3,14 @@
 ## Introduction Document Goals
 > Describe the main goals of this document's sections
 
+
 ## Main Product Features & Capabilities
 > List product features in planned-implementation order according to the risks involved with not implementing those features.
+
+* Persistent Database
+* Chat system
+* Sign-up and Log-In system
+* Data Export
 
 ## Related Documentation
 
