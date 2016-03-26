@@ -1,5 +1,16 @@
 # Software Design Specification
 
+* [Introduction Document Goals](#introduction-document-goals)
+* [Main Product Features & Capabilities](#main-product-features--capabilities)
+* [Related Documentation](#related-documentation)
+* [UML Modeling](#uml-modeling)
+  * [Deployment Diagram](#deployment-diagram)
+  * [CRC Cards & Class Diagrams](#crc-cards--class-diagrams)
+  * [Sequence & State Diagrams](#behaviour--sequence-andor-state-diagrams)
+* [Persistence](#persistence)
+* [Non-functional Requirements](#non-functional-requirements)
+* [Initial Test Plan](#initial-test-plan-optional)
+
 ## Introduction Document Goals
 > Describe the main goals of this document's sections
 
@@ -12,6 +23,7 @@ This document will outline in detail the software architecture and design for th
 * **Chat system** - Another primary requirement made by the client is the ability to send instant messages between project members and the ability to pin important information
 * **Sign-up and Log-In system** - The web app is intended for the use of only the organization's volunteers, thus requires user verification 
 * **Data Export** - for archiving and auditing purposes the web app will support data export into an external document
+* **Dashboard** - present all the user's relevant data in a concise and easy to understand manner.
 
 ## Related Documentation
 
@@ -24,7 +36,7 @@ This document will outline in detail the software architecture and design for th
 ## UML Modeling
 > In the following sections, for each UML diagram, need to explain each component and details on what risks does it answer for. (at least the main risks)
 
-### Deployment Diagrams
+### Deployment Diagram
 > At least 1 UML diagram describing the physical parts of the product and the way they interact 
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Deployment%20Diagram.png|alt=deployment-diagram]]
@@ -34,6 +46,8 @@ This document will outline in detail the software architecture and design for th
 for each class list its main responsibilities and the relation between the classes 
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/CRC%20Diagram.png|alt=CRC-Diagram]]
+
+---
 
 > Diagram describing the main relations between the classes - detail only public methods
 
@@ -50,8 +64,18 @@ for each class list its main responsibilities and the relation between the class
 > Describe how data is saved in the system, how files are created and their structure.
 > If using relational DB, Provide initial planning of tables and their relations (even for MongoDB?)
 
+The data will be saved in a Mongo database structured in following collections:
+* **Volunteers**
+* **Renovations** - Each document in the Renovations collection will hold a relation to the volunteers assigned to it.
+* **Chat_History** - Each document in the Chat_History collection will hold a relation to a Renovations document
+
+
 ## Non-functional Requirements
 > Describe in a few sentences how the offered design answers these requirements 
+
+* The Sign-up\Login system will provide a layer of protections to users' sensitive information.
+* The ability to export data to an external file directly solves the "Data Export" requirement.
+* The Dashboard will provide a user friendly interface to access all the web app capabilities.
 
 ## Initial Test Plan (optional)
 > Explain which parts of the system are planned to be tested and why its enough
