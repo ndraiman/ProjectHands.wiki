@@ -38,4 +38,4 @@ Mean Stack:
 ### Coding Convention
 Following Google's <a href="https://google.github.io/styleguide/javascriptguide.xml" target="_blank">JavaScript Style Guide</a>
 ### Initial Architecture
-![alt Architecture](https://github.com/Nexxado/ProjectHands/raw/master/documents/Architecture.jpg)
+![alt Architecture](https://github.com/Nexxado/ProjectHands/raw/master/documents/Inception/Architecture.jpg)
