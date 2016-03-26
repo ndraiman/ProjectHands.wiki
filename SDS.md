@@ -12,12 +12,10 @@
 * [Initial Test Plan](#initial-test-plan-optional)
 
 ## Introduction Document Goals
-> Describe the main goals of this document's sections
 
 This document will outline in detail the software architecture and design for the Project 'Hands' web application.  This document will provide several views of the system's design in order to facilitate communication and understanding of the system.  It intends to capture and convey the significant architectural and design decisions that have been made for this project.
 
 ## Main Product Features & Capabilities
-> List product features in planned-implementation order according to the risks involved with not implementing those features.
 
 * **Persistent Database** - One of the primary requirements of the client is the ability to store & manipulate data.
 * **Chat system** - Another primary requirement made by the client is the ability to send instant messages between project members and the ability to pin important information
@@ -37,23 +35,19 @@ This document will outline in detail the software architecture and design for th
 > In the following sections, for each UML diagram, need to explain each component and details on what risks does it answer for. (at least the main risks)
 
 ### Deployment Diagram
-> At least 1 UML diagram describing the physical parts of the product and the way they interact 
-
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Deployment%20Diagram.png|alt=deployment-diagram]]
 
 ### CRC Cards & Class Diagrams
-> Diagram consisting of a at least 3-4 CRC cards for the main classes identified in the product
-for each class list its main responsibilities and the relation between the classes 
+
+#### CRC Diagram
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/CRC%20Diagram.png|alt=CRC-Diagram]]
 
----
-
-> Diagram describing the main relations between the classes - detail only public methods
+#### Class Diagram
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Class%20Diagram.png|alt=Class-Diagram]]
 
->> * its possible the 2 diagrams will contain somewhat the same data, its 2 different methods that can complement each other
+> * its possible the 2 diagrams will contain somewhat the same data, its 2 different methods that can complement each other
 
 ### Behaviour : Sequence and/or State Diagrams
 > Sequence and\or State diagram describing the interaction between the different system's parts while performing some functionality
@@ -61,8 +55,6 @@ for each class list its main responsibilities and the relation between the class
 ---
 
 ## Persistence
-> Describe how data is saved in the system, how files are created and their structure.
-> If using relational DB, Provide initial planning of tables and their relations (even for MongoDB?)
 
 The data will be saved in a Mongo database structured in following collections:
 * **Volunteers**
@@ -71,7 +63,6 @@ The data will be saved in a Mongo database structured in following collections:
 
 
 ## Non-functional Requirements
-> Describe in a few sentences how the offered design answers these requirements 
 
 * The Sign-up\Login system will provide a layer of protections to users' sensitive information.
 * The ability to export data to an external file directly solves the "Data Export" requirement.
