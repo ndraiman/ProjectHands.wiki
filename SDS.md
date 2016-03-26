@@ -47,6 +47,10 @@ This document will outline in detail the software architecture and design for th
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Class%20Diagram.png|alt=Class-Diagram]]
 
+#### State Diagram
+
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/State%20Diagram.png|alt=State-Diagram]]
+
 > * its possible the 2 diagrams will contain somewhat the same data, its 2 different methods that can complement each other
 
 ### Behaviour : Sequence and/or State Diagrams
