@@ -135,7 +135,7 @@ The rest of the document contains:
 
 ### Main Use-case Diagrams 
 
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/main-use-case-diagram.updated.png|alt=main-uc-diagram]]
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/main-use-case-diagram.updated.png|alt=main-uc-diagram]]
 
 <hr/>
 
@@ -208,7 +208,7 @@ The rest of the document contains:
 
 #### View a [Live Prototype](https://project-hands.herokuapp.com)
 
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/homepage-wireframe.png|Homepage Wireframe]]
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/homepage-wireframe.png|Homepage Wireframe]]
 <hr/>
-[[https://github.com/Nexxado/ProjectHands/blob/master/documents/profile-prototype.png|Profile Wireframe]]
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SRS/profile-prototype.png|Profile Wireframe]]
  
