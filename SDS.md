@@ -61,7 +61,7 @@ This document will outline in detail the software architecture and design for th
 * *Class Diagram Purpose:* a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * a single Database will always exist. it can communicate with more than 1 chat room (since each renovation has its own chat room). it can send information to more than one renovationInfo pages since more than one will be open at any given time. It will also send information to the Volunteer Dashboard, which is per Volunteer and thus has more than one at any given time.
 
-### Behaviour : Sequence and/or State Diagrams
+### Behaviour: Sequence and/or State Diagrams
 
 #### State Diagram
 
@@ -75,6 +75,7 @@ This document will outline in detail the software architecture and design for th
 
 * *Sequence Diagram Purpose:*  an interaction diagram that shows how processes operate with one another and in what order.
 * This sequence diagram is showing the way a volunteer will register to the site and get the approval it needs to start using the site (upper part of diagram). once the Register process is done and approved - he can log in to the site (bottom part of diagram)
+
 ---
 
 ## Persistence
