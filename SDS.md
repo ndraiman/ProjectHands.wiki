@@ -6,10 +6,10 @@
 * [UML Modeling](#uml-modeling)
   * [Deployment Diagram](#deployment-diagram)
   * [CRC Cards & Class Diagrams](#crc-cards--class-diagrams)
-  * [Sequence & State Diagrams](#behaviour--sequence-andor-state-diagrams)
+  * [Sequence & State Diagrams](#behavior-sequence--state-diagrams)
 * [Persistence](#persistence)
 * [Non-functional Requirements](#non-functional-requirements)
-* [Initial Test Plan](#initial-test-plan-optional)
+* [Initial Test Plan](#initial-test-plan)
 
 ## Introduction Document Goals
 
@@ -61,7 +61,7 @@ This document will outline in detail the software architecture and design for th
 * *Class Diagram Purpose:* a type of static structure diagram that describes the structure of a system by showing the system's classes, their attributes, operations (or methods), and the relationships among objects.
 * a single Database will always exist. it can communicate with more than 1 chat room (since each renovation has its own chat room). it can send information to more than one renovationInfo pages since more than one will be open at any given time. It will also send information to the Volunteer Dashboard, which is per Volunteer and thus has more than one at any given time.
 
-### Behaviour: Sequence and/or State Diagrams
+### Behavior: Sequence & State Diagrams
 
 #### State Diagram
 
@@ -92,25 +92,13 @@ The data will be saved in a Mongo database structured in following collections:
 * The ability to export data to an external file directly solves the "Data Export" requirement.
 * The Dashboard will provide a user friendly interface to access all the web app capabilities.
 
-## Initial Test Plan (optional)
-> Explain which parts of the system are planned to be tested and why its enough
-Explain how those tests are going to be performed
-Describe unit testing (for individual but meaningful parts), integration testing, functionality testing, useability testing.
-Try and connect the testing to the requirements made in the SRS document.
-Explain how you're planning to follow up on errors found in the tests 
+## Initial Test Plan
 
-> Exmaple Structure:
-* Planned Unit Testing - what is the test, test development, frequency of testing
-* Planned System Testing - same as above
-* Planned Useability / UX testing
-* How errors are going to be handled when found
-
-
-* Planned Unit Testing - Developed using [Karma](https://karma-runner.github.io) & [Jasmine](http://jasmine.github.io/) and tested continuously during development
+* **Planned Unit Testing** - Developed using [Karma](https://karma-runner.github.io) & [Jasmine](http://jasmine.github.io/) and tested continuously during development
   * Database methods - CRUD. (Create, Read, Update, Delete)
   * Chat methods - Send/Receive messages, server broadcast.
-* Planned System Testing - Manual testing on every prototype made or changes made to those systems
+* **Planned System Testing** - Manual testing on every prototype made or changes made to those systems
   * Login/Sign-up System
   * Data Export 
-* Planned Usability / UX Testing - Manual testing on every prototype, sending prototype to the client for feedback.
-* Handling Errors - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting the code in the future.
+* **Planned Usability / UX Testing** - Manual testing on every prototype, sending prototype to the client for feedback.
+* **Handling Errors** - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting the code in the future.
