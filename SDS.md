@@ -55,6 +55,10 @@ This document will outline in detail the software architecture and design for th
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/State%20Diagram.png|alt=State-Diagram]]
 
+#### Sequence Diagram
+
+[[https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png|alt=Sequence-Diagram]]
+
 > Sequence and\or State diagram describing the interaction between the different system's parts while performing some functionality
 
 ---
