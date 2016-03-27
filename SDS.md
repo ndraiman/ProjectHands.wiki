@@ -25,7 +25,7 @@ This document will outline in detail the software architecture and design for th
 
 ## Related Documentation
 
-* Risk Management (link)
+* [Risk Management] (../wiki/Risk-Management)
 * [User Manual](../wiki/User-Manual)
 * SDS Review Summary (link)
 
