@@ -37,6 +37,11 @@ This document will outline in detail the software architecture and design for th
 ### Deployment Diagram
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Deployment%20Diagram.png|alt=deployment-diagram]]
 
+* **Web Application** - the site itself which the Client (user) will be able to interact. including all the logic and GUI.
+* **Server** - the Database server from an external site. e.g. Microsoft Azure. the inner DB are simply collections in Mongo.
+* We have decided to go in that approach for the simplicity and fast response of this design. User will interact with site and site with Database (Pushing and Pulling data).
+* **The Risk it handles:** Data Security. The user will only be able to access what the site introduce to him. the Database is separate and protected.
+
 ### CRC Cards & Class Diagrams
 
 #### CRC Diagram
