@@ -1,10 +1,10 @@
 # User Manual
 ## Table of Content
-1. Getting Started
-2. How to Use
-3. Troubleshooting
-4. FAQ: General
-5. FAQ: Operational
+1. [Getting Started](#getting-started)
+2. [How to Use](#how-to-use)
+3. [Troubleshooting](#troubleshooting)
+4. [FAQ: General](#faq-general)
+5. [FAQ: Operational](#faq-operational)
 
 ## Getting Started
 ### Sign-In Process
