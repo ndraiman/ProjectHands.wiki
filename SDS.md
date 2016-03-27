@@ -104,3 +104,13 @@ Explain how you're planning to follow up on errors found in the tests
 * Planned System Testing - same as above
 * Planned Useability / UX testing
 * How errors are going to be handled when found
+
+
+* Planned Unit Testing - Developed using [Karma](https://karma-runner.github.io) & [Jasmine](http://jasmine.github.io/) and tested continuously during development
+  * Database methods - CRUD. (Create, Read, Update, Delete)
+  * Chat methods - Send/Receive messages, server broadcast.
+* Planned System Testing - Manual testing on every prototype made or changes made to those systems
+  * Login/Sign-up System
+  * Data Export 
+* Planned Usability / UX Testing - Manual testing on every prototype, sending prototype to the client for feedback.
+* Handling Errors - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting this code in the future.
