@@ -69,6 +69,7 @@ This document will outline in detail the software architecture and design for th
 
 * *State Diagram Purpose:* a type of diagram used to describe the behavior of systems.
 * This is a simple state diagram showing how a Team Manager or a Volunteer (simply differ in permissions) will interact with the system using a Dashboard page to make the user experience easy and smooth.
+
 #### Sequence Diagram
 
 [[https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png|alt=Sequence-Diagram]]
