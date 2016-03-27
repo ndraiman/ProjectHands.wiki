@@ -113,4 +113,4 @@ Explain how you're planning to follow up on errors found in the tests
   * Login/Sign-up System
   * Data Export 
 * Planned Usability / UX Testing - Manual testing on every prototype, sending prototype to the client for feedback.
-* Handling Errors - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting this code in the future.
+* Handling Errors - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting the code in the future.
