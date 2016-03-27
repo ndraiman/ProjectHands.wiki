@@ -32,7 +32,6 @@ This document will outline in detail the software architecture and design for th
 ---
 
 ## UML Modeling
-> In the following sections, for each UML diagram, need to explain each component and details on what risks does it answer for. (at least the main risks)
 
 ### Deployment Diagram
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Deployment%20Diagram.png|alt=deployment-diagram]]
@@ -52,8 +51,6 @@ This document will outline in detail the software architecture and design for th
 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/Class%20Diagram.png|alt=Class-Diagram]]
 
-> * its possible the 2 diagrams will contain somewhat the same data, its 2 different methods that can complement each other
-
 ### Behaviour : Sequence and/or State Diagrams
 
 #### State Diagram
@@ -64,7 +61,6 @@ This document will outline in detail the software architecture and design for th
 
 [[https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png|alt=Sequence-Diagram]]
 
-> Sequence and\or State diagram describing the interaction between the different system's parts while performing some functionality
 
 ---
 
@@ -94,15 +90,3 @@ Explain how you're planning to follow up on errors found in the tests
 * Planned System Testing - same as above
 * Planned Useability / UX testing
 * How errors are going to be handled when found
-
----
----
----
-> # Not in this page:
->> ## Risk Management
->>> Plan a risk management plan - table containing each risk, its severity, probability, which steps were taken to avoid lower the chance, what will you do if the risk happens.
-
->>> For **Main Risks**, deeper explanation is required and\or how the prototype for the framework helps handling this risk.
-
->> ## User Manual
->>> Provide at least main Chapters for the user manual document
