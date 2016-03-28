@@ -72,7 +72,9 @@ This document will outline in detail the software architecture and design for th
 
 #### Sequence Diagram
 
-[[https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png|alt=Sequence-Diagram]]
+*Click image to view in full size*
+
+[ ![](https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png) ](https://raw.githubusercontent.com/Nexxado/ProjectHands/master/documents/SDS/Sequence.png)
 
 * *Sequence Diagram Purpose:*  an interaction diagram that shows how processes operate with one another and in what order.
 * This sequence diagram is showing the way a volunteer will register to the site and get the approval it needs to start using the site (upper part of diagram). once the Register process is done and approved - he can log in to the site (bottom part of diagram)
