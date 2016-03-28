@@ -18,10 +18,15 @@ This document will outline in detail the software architecture and design for th
 ## Main Product Features & Capabilities
 
 * **Persistent Database** - One of the primary requirements of the client is the ability to store & manipulate data.
+ * Risk answered: The risk of losing information for one. the Database will always keep persistant data.
 * **Chat system** - Another primary requirement made by the client is the ability to send instant messages between project members and the ability to pin important information
+ * Risk answered: The risk of volunteers missing important information because they use Whatsapp and the messages get pushed to the top when new messages come in. Our chat system will pin information to the top and will open different room for each renovation.
 * **Sign-up and Log-In system** - The web app is intended for the use of only the organization's volunteers, thus requires user verification 
+ * Risk answered: the risk of divulging sensitive information to people who shouldnt get access to it. The sign-up system is there for extra layer of protection.
 * **Data Export** - for archiving and auditing purposes the web app will support data export into an external document
+ * Risk answered: 2 risks. first, the risk of having volunteers who are of old age and might have problems with new technology, we will export the data to a file that can be printed to ease their use of the system. Second, the risk of a network failure which will render the records inaccessible until the network is back up. having physical files as an offline solution.
 * **Dashboard** - present all the user's relevant data in a concise and easy to understand manner.
+ * Risk answered: the risk of making the user experience too cumbersome. the volunteers are not "professionals" so they simply want to get the needed information as fast as possible. The dashboard will be centralized and easy to understand.
 
 ## Related Documentation
 
