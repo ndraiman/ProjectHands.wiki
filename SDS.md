@@ -103,9 +103,10 @@ The data will be saved in a Mongo database structured in following collections:
 
 ## Non-functional Requirements
 
-* The Sign-up\Login system will provide a layer of protections to users' sensitive information.
-* The ability to export data to an external file directly solves the "Data Export" requirement.
+* The system will be cross-platform including Web, Android and IOS. It will require no installation.
+* The system will be modular, making it maintenance easy and open to future changes.
 * The Dashboard will provide a user friendly interface to access all the web app capabilities.
+* Part of the project will be a Corporate Website for the organization to appeal to more people to join the organization.
 
 ## Initial Test Plan
 
