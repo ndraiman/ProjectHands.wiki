@@ -75,9 +75,9 @@ This document will outline in detail the software architecture and design for th
 * *State Diagram Purpose:* a type of diagram used to describe the behavior of systems.
 * This is a simple state diagram showing how a Team Manager or a Volunteer (simply differ in permissions) will interact with the system using a Dashboard page to make the user experience easy and smooth.
 
-#### Sequence Diagram
+#### Sequence Diagrams
 
-<h1>Login & Register</h1>
+#### <u>Login & Register</u>
 
 *Click image to view in full size*
 [ ![](https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/Sequence.png) ](https://raw.githubusercontent.com/Nexxado/ProjectHands/master/documents/SDS/Sequence.png)
@@ -85,7 +85,8 @@ This document will outline in detail the software architecture and design for th
 * *Sequence Diagram Purpose:*  an interaction diagram that shows how processes operate with one another and in what order.
 * This sequence diagram is showing the way a volunteer will register to the site and get the approval it needs to start using the site (upper part of diagram). once the Register process is done and approved - he can log in to the site (bottom part of diagram)
 
-<h1>Renovation Creation and Volunteers assignment</h1>
+<br/>
+#### <u>Renovation Creation and Volunteers assignment</u>
 
 *Click image to view in full size*
 [ ![](https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/RenoCreate.png) ](https://github.com/Nexxado/ProjectHands/raw/master/documents/SDS/RenoCreate.png)
