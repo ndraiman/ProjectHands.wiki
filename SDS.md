@@ -32,7 +32,7 @@ This document will outline in detail the software architecture and design for th
 
 * [Risk Management] (../wiki/Risk-Management)
 * [User Manual](../wiki/User-Manual)
-* SDS Review Summary (link)
+* [SDS Review Summary](#review-summary)
 
 ---
 
@@ -124,3 +124,13 @@ The Renovations data will be saved in a Mongo database structured in following c
   * Data Export 
 * **Planned Usability / UX Testing** - Manual testing on every prototype, sending prototype to the client for feedback.
 * **Handling Errors** - the point of failure will be tracked down and debugged, fixing the errors will be done in a modular and clean way in order to avoid issue regression & revisiting the code in the future.
+
+---
+
+## Review Summary
+#### 31.03.2016
+* Added Risks to Main Product Features & Capabilities
+* Added new sequence diagram that describes main use case 
+* Updated first two non-functional requirements
+* Added collection diagram for our MongoDB
+
