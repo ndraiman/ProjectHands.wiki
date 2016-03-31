@@ -96,11 +96,15 @@ This document will outline in detail the software architecture and design for th
 ## Persistence
 
 The Renovations data will be saved in a Mongo database structured in following collections:
-* **Volunteers**
-* **Renovations**
+* **User**
+* **Renovation**
 * **Renovation Event**
 * **Mission**
-
+* **Massage**
+* **chat_room**
+* **Donor**
+* **Donation**
+ 
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/renovation_erd.PNG|alt=Renovation-Diagram]]
 
 ## Non-functional Requirements
