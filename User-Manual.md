@@ -28,6 +28,6 @@
   
 Optional commands
 * install gulp globally: `npm install -g gulp`
-* `gulp watch` - activate automatic LiveReload & JSHint.
-* `gulp css-autoprefixer` - automically add vendor prefixes to CSS rules
+* `gulp watch` - activate automatic Live Reload & JSHint.
+* `gulp css-autoprefixer` - automatically add vendor prefixes to CSS rules
 
