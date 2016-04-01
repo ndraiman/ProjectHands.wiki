@@ -28,6 +28,7 @@
   
   
   * Optional commands
+    * install gulp globally: `npm install -g gulp`
     * `gulp watch` - activate automatic LiveReload & JSHint.
     * `gulp css-autoprefixer` - automically add vendor prefixes to CSS rules
 
