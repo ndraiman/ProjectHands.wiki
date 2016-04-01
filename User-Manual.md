@@ -25,4 +25,9 @@
   5. To run tests: `npm test`
   6. Run the server: `npm start`
   7. Access the server at localhost:8080
+  
+  
+  * Optional commands
+    * `gulp watch` - activate automatic LiveReload & JSHint.
+    * `gulp css-autoprefixer` - automically add vendor prefixes to CSS rules
 
