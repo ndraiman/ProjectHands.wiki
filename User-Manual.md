@@ -18,17 +18,16 @@
 ## FAQ: General
 ## FAQ: Operational
 #### 1. How to run the server locally
-  1. Install dependencies by running `npm install`
-  2. Install Karma-cli (for testing): `npm install -g karma-cli`
-  3. Install [MongoDB](https://www.mongodb.org/) & add `path-to-folder\MongoDB\Server\<verison>\bin` to your PATH
-  4. Run MongoDB locally by running `mongod` in the CLI
-  5. To run tests: `npm test`
-  6. Run the server: `npm start`
-  7. Access the server at localhost:8080
+1. Install dependencies by running `npm install`
+2. Install Karma-cli (for testing): `npm install -g karma-cli`
+3. Install [MongoDB](https://www.mongodb.org/) & add `path-to-folder\MongoDB\Server\<verison>\bin` to your PATH
+4. Run MongoDB locally by running `mongod` in the CLI (optional: `--dbpath path` to override default path to DB)
+5. To run tests: `npm test`
+6. Run the server: `npm start`
+7. Access the server at `localhost:8080`
   
-  
-  * Optional commands
-    * install gulp globally: `npm install -g gulp`
-    * `gulp watch` - activate automatic LiveReload & JSHint.
-    * `gulp css-autoprefixer` - automically add vendor prefixes to CSS rules
+Optional commands
+* install gulp globally: `npm install -g gulp`
+* `gulp watch` - activate automatic LiveReload & JSHint.
+* `gulp css-autoprefixer` - automically add vendor prefixes to CSS rules
 
