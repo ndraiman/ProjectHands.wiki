@@ -22,9 +22,10 @@
 2. Install Karma-cli (for testing): `npm install -g karma-cli`
 3. Install [MongoDB](https://www.mongodb.org/) & add `path-to-folder\MongoDB\Server\<verison>\bin` to your PATH
 4. Run MongoDB locally by running `mongod` in the CLI (optional: `--dbpath path` to override default path to DB)
-5. To run tests: `npm test`
-6. Run the server: `npm start`
-7. Access the server at `localhost:8080`
+5. Seed MongoDB with mock object by running `db-seed/db-seed.bat` (for Windows)
+6. To run tests: `npm test`
+7. Run the server: `npm start`
+8. Access the server at `localhost:8080`
   
 Optional commands
 * install gulp globally: `npm install -g gulp`
