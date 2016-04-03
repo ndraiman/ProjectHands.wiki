@@ -1,4 +1,18 @@
 # Minimum Viable Product
+
+### Table of Contents
+* [Iteration Goals](#iteration-goals)
+* [Iteration Roles](#iteration-roles)
+* [Iteration Current Tasks](#iteration-current-tasks)
+* [Screenshots before Iteration](#screenshots-before-iteration)
+* [Screenshots after Iteration](#screenshots-after-iteration)
+* [Accumulated Completion Points](#accumulated-completion-points)
+* [Reference to Diagrams](#reference-to-diagrams)
+* [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
+* [Iteration Conclusion](#iteration-conclusion)
+
+---
+
 ## Iteration Goals:
 This iteration's main goal will be to create the bare-bones of the whole project, meaning the creation of:
 * User Dashboard
@@ -18,6 +32,7 @@ This iteration's main goal will be to create the bare-bones of the whole project
 [![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration1/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration1/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
+
 ## Accumulated Completion Points:
 * Renovation Project Page - 13 Points
 * Basic Dashboard Page - 21 Points
