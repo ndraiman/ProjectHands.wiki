@@ -1,10 +1,6 @@
 # Zero Feature Release
 
-### Table of Contents
-
-* **[Product Backlog](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aissue+is%3Aopen+label%3A%220+-+Backlog%22)**
-* [User Stories](#user-stories)
-* [Iteration 1 Planning](#iteration-1-planning)
+## [Product Backlog](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aissue+is%3Aopen+label%3A%220+-+Backlog%22)
 
 ## User Stories:
 
