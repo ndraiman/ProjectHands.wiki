@@ -1,8 +1,12 @@
 # Zero Feature Release
 
-## User Stories:
-> Template: As a {type of user}, I want {some goal} so that {some reason}.
+### Table of Contents
 
+* **[Product Backlog](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aissue+is%3Aopen+label%3A%220+-+Backlog%22)**
+* [User Stories](#user-stories)
+* [Iteration 1 Planning](#iteration-1-planning)
+
+## User Stories:
 
 |   | Title              | Story     |
 |---|--------------------|-----------|
