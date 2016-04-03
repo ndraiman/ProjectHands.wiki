@@ -11,8 +11,11 @@ This iteration's main goal will be to create the bare-bones of the whole project
 * The whole team
 
 ## Iteration Current Tasks:
-[Current Tasks](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aissue+milestone%3A%22Iteration+1+-+MVP%22)
+* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aissue+milestone%3A%22Iteration+1+-+MVP%22)
+* [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=[%22Iteration%201%20-%20MVP%22]) - Visual Issues Board
+
 ## Screenshots before Iteration
+[![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration1/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration1/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
 ## Accumulated Completion Points:
