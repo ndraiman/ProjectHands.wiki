@@ -46,7 +46,14 @@ The dashboard i a way to orginize all of your tasks,jops,chats in one place that
 
 ## How to Use
 ## Troubleshooting
+ in any case of problem or bugs , you can contact us by filling the contact us from on the website
+
 ## FAQ: General
+#### 1. Do i need to install plugins to be able to use the website ?
+No , the website is ready to use without any plugins.
+#### 2. When i volunteer do they profit money from me ?
+No , we do not get paid for the volunteering you do in any of the projects.
+
 ## FAQ: Operational
 #### 1. How to run the server locally
 1. Install dependencies by running `npm install`
