@@ -1,5 +1,5 @@
 #Code access
-You can find and download in the code page
+You can find and download in the code page or by doing Fork
 
 #Project code
 The code is managed on 'github' ,involving The MEAN Stack
