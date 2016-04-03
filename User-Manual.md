@@ -5,7 +5,7 @@
 3. [Troubleshooting](#troubleshooting)
 4. [FAQ: General](#faq-general)
 5. [FAQ: Operational](#faq-operational)
-  * [How to run the server locally](#1-how-to-run-the-server-locally)
+  * [How to run the server locally](#1-how-to-install-the-server-locally)
 
 ## Getting Started
 ProjectHands is a Web Based system aimed to automate the management of charity Projects that includes managers,volunteers and people who is being helped , To save the time and get better performance of what is being done.
@@ -58,17 +58,22 @@ No , the website is ready to use without any plugins.
 No , we do not get paid for the volunteering you do in any of the projects.
 
 ## FAQ: Operational
-#### 1. How to run the server locally
+#### 1. How to install the server
 1. Install dependencies by running `npm install`
-2. Install Karma-cli (for testing): `npm install -g karma-cli`
-3. Install [MongoDB](https://www.mongodb.org/) & add `path-to-folder\MongoDB\Server\<verison>\bin` to your PATH
-4. Run MongoDB locally by running `mongod` in the CLI (optional: `--dbpath path` to override default path to DB)
-5. Seed MongoDB with mock object by running `db-seed/db-seed.bat` (for Windows, `db-seed/db-seed.sh` for Linux)
-6. To run tests: `npm test`
-7. Run the server: `npm start`
-8. Access the server at `localhost:8080`
-  
-Optional commands
-* install gulp globally: `npm install -g gulp`
-* `gulp watch` - activate automatic Live Reload & JSHint.
-* `gulp css-autoprefixer` - automatically add vendor prefixes to CSS rules
+2. Install Karma-cli (Client Testing): `npm install -g karma-cli`
+3. Install Mocha (Server Testing): `npm install -g mocha`
+4. install gulp (Task Runner): `npm install -g gulp`
+5. Install [MongoDB](https://www.mongodb.org/) & add `path-to-folder\MongoDB\Server\<verison>\bin` to your PATH
+6. Seed MongoDB with mock object by running `db-seed/db-seed.bat` (for Windows, `db-seed/db-seed.sh` for Linux)
+
+#### 2. How to run tasks and tests
+1. `karma start` - run client unit testing
+1. `gulp mocha` - run server unit testing
+2. `gulp watch` - activate automatic Live Reload & JSHint.
+3. `gulp css-autoprefixer` - automatically add vendor prefixes to CSS rules
+
+#### 3. How to run the server
+1. Run MongoDB locally by running `mongod` in the CLI (optional: `--dbpath path` to override default path to DB)
+2. To run tests: `npm test` (single run)
+3. Run the server: `npm start`
+4. Access the server at `localhost:8080`
