@@ -3,9 +3,6 @@
 ## User Stories:
 > Template: As a {type of user}, I want {some goal} so that {some reason}.
 
-### View Statistics about Renovations:
-
-
 
 |   | Title              | Story     |
 |---|--------------------|-----------|
