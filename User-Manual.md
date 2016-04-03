@@ -46,7 +46,10 @@ The dashboard i a way to orginize all of your tasks,jops,chats in one place that
 
 ## How to Use
 ## Troubleshooting
- in any case of problem or bugs , you can contact us by filling the contact us from on the website
+ in any case of problem or bugs , you can contact us by the following ways :
+
+1. Filling the contact us from on the website 
+2. Open an issue through [Issues board](https://github.com/Nexxado/ProjectHands/issues)
 
 ## FAQ: General
 #### 1. Do i need to install plugins to be able to use the website ?
