@@ -5,7 +5,9 @@
 3. [Troubleshooting](#troubleshooting)
 4. [FAQ: General](#faq-general)
 5. [FAQ: Operational](#faq-operational)
-  * [How to run the server locally](#1-how-to-install-the-server-locally)
+  * [How to install the server](#1-how-to-install-the-server)
+  * [How to run tasks and tests](#2-how-to-run-tasks-and-tests)
+  * [How to run the server](#3-how-to-run-the-server)
 
 ## Getting Started
 ProjectHands is a Web Based system aimed to automate the management of charity Projects that includes managers,volunteers and people who is being helped , To save the time and get better performance of what is being done.
