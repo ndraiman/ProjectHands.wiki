@@ -23,8 +23,26 @@ http://project-hands.azurewebsites.net/#/home
 5-once the account is ready , you can use it to Log-In
 
 ### Log-In Process
+To Log-In please open the following URL:
+
+http://project-hands.azurewebsites.net/#/home
+
+1. Find User Log-In at the upper right corner 
+2. Fill your username and password that you registerd with
+3. Press login
+
 ### Using User Dashboard
+The dashboard i a way to orginize all of your tasks,jops,chats in one place that is customizable by you
+
+1. After you logged-in you can see the Dashboard on the navigation bar
+2. Drag the relevant widgets to you dashboard from the widgets inventory
+3. For every widgets select which data it will show
+
 ### Contacting Team Leader
+1. Go to the renovation page that the team leader exists in
+2. Click on his name on the chat
+3. You can contact him by chat or can see his public details and call him
+
 
 ## How to Use
 ## Troubleshooting
