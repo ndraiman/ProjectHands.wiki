@@ -4,4 +4,4 @@
 
 #### You can navigate through our wiki using the sidebar to the right.
 
-#### [Team Specific Instructions](https://github.com/Nexxado/ProjectHands/blob/master/documents/Instructions.md)
+#### [Team Specific Instructions](https://github.com/Nexxado/ProjectHands/wiki/Team-Instructions)
