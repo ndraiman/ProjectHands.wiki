@@ -1,4 +1,4 @@
-# Instructions
+# Team Instructions
 
 ## I. Always work on a separate branch!!!
 
