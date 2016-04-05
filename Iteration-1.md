@@ -14,12 +14,14 @@
 ---
 
 ## Iteration Goals:
-This iteration's main goal will be to create the bare-bones of the whole project, meaning the creation of:
+This iteration's main goal will be to create the bare-bones of the whole project, a minimum viable product, meaning the creation of:
 * User Dashboard
 * Database Endpoints
 * Renovation Project Page
 * User framework including User Permissions
 * Basic Chat System
+
+With those feature in place, the client will be able to check the main functionality of the product, Managing Renovation Projects, and give initial feedback.
 
 ## Iteration Roles:
 * The whole team
