@@ -1,4 +1,3 @@
-## Heap Overflow 
 ### Our project problems and solutions - questions and answers
 
 
