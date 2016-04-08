@@ -1,6 +1,11 @@
 # User Manual
 ## Table of Content
 1. [Getting Started](#getting-started)
+  * [Sign-In]()
+  * [Log-In]()
+  * [Using User Dashboard]()
+  * [Contacting Team Leader]()
+
 2. [How to Use](#how-to-use)
 3. [Troubleshooting](#troubleshooting)
 4. [FAQ: General](#faq-general)
