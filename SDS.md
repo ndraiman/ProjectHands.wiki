@@ -107,6 +107,10 @@ The Renovations data will be saved in a Mongo database structured in following c
  
 [[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/renovation_erd.PNG|alt=Renovation-Diagram]]
 
+Updated tables
+
+[[https://github.com/Nexxado/ProjectHands/blob/master/documents/SDS/tables.jpg|alt=Renovation-Diagram]]
+
 ## Non-functional Requirements
 
 * The system will be cross-platform including Web, Android and IOS. It will require no installation.
