@@ -82,4 +82,5 @@ No , we do not get paid for the volunteering you do in any of the projects.
 1. Run MongoDB locally by running `mongod` in the CLI (optional: `--dbpath path` to override default path to DB)
 2. To run tests: `npm test` (single run)
 3. Run the server: `npm start`
-4. Access the server at `localhost:8080`
+4. OR Run the server with DEBUG prints: `npm run debug`
+5. Access the server at `localhost:8080`
