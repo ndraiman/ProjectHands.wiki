@@ -47,7 +47,15 @@ With those feature in place, the client will be able to check the main functiona
 > None for now.
 
 ## Team Meetings / User feedback / Weekly Summaries:
-> Will meet this week
+Mid-Iteration Meeting:
+* Completed Database methods - both frontend and backend
+* Completed Basic chat system
+* Completed Basic Dashboard page
+
+The rest of the iteration will focus on:
+* Polishing the Dashboard page and chat system
+* Finishing the renovation page.
+* Merging all the work and fixing resulting bugs.
 
 ## Iteration Conclusion:
 > Only once iteration is finished
