@@ -19,7 +19,7 @@ This iteration's main goal will be to add some advanced features to the bare-bon
 * Renovation Project Page V2 with the added feature to Add/Edit Renovation pages.
 * Promotional Site - Homepage and informational pages about the organization.
 * (Optional - only if time frame allows) Implementation of Website Notifications
-With those feature in place, the client will be able to check the main functionality of the product, Managing Renovation Projects, and give initial feedback.
+With those feature in place, the client will be able to start seeing some advanced functionality and more advanced features.
 
 ## Iteration Roles:
 * Ihab & Netanel as the Backend development team.
