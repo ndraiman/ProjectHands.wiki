@@ -27,7 +27,7 @@ With those feature in place, the client will be able to start seeing some advanc
 
 ## Iteration Current Tasks:
 * [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+-+ASM%22)
-* [HuBoard](Huboard link here) - Visual Issues Board
+* [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=%5B%22Iteration%202%20-%20ASM%22%5D) - Visual Issues Board
 
 ## Screenshots before Iteration
 (Screenshot here)
