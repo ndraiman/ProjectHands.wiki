@@ -26,7 +26,7 @@ With those feature in place, the client will be able to check the main functiona
 * Ruby & Dan as the Frontend development team.
 
 ## Iteration Current Tasks:
-* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2%22)
+* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+-+ASM%22)
 * [HuBoard](Huboard link here) - Visual Issues Board
 
 ## Screenshots before Iteration
