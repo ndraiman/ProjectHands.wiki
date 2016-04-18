@@ -49,8 +49,6 @@ With those feature in place, the client will be able to start seeing some advanc
 ## Reference to Diagrams:
 > None for now.
 
-## Team Meetings / User feedback / Weekly Summaries:
-
 The rest of the iteration will focus on:
 * Fix up bugs in libraries we used.
 * Start researching for next iteration.
