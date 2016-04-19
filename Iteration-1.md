@@ -7,7 +7,6 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Accumulated Completion Points](#accumulated-completion-points)
-* [Reference to Diagrams](#reference-to-diagrams)
 * [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
 
@@ -44,9 +43,6 @@ With those feature in place, the client will be able to check the main functiona
 
 **Total: 60**
 
-## Reference to Diagrams:
-> None for now.
-
 ## Team Meetings / User feedback / Weekly Summaries:
 Mid-Iteration Meeting:
 * Completed Database methods - both frontend and backend
@@ -59,4 +55,7 @@ The rest of the iteration will focus on:
 * Merging all the work and fixing resulting bugs.
 
 ## Iteration Conclusion:
-> Only once iteration is finished
+* We completed all the iteration issues.
+* Created Unit-Tests for both Frontend and Backend
+
+Still need to fix remaining bugs and add additional functionality in the upcoming iterations.
