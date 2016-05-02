@@ -12,7 +12,8 @@ This code is open-source, under the copy rights of The MIT License (MIT) And "Az
 
 
 ##Server side
-Contains of two major parts
+Contains of two major parts :
+
 1. utils
 2. Routes
 
