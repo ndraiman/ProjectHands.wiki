@@ -1,5 +1,4 @@
-# Iteration Title 
-
+# Heavy-Lifting Backend & Speeding Up Frontend
 ### Table of Contents
 * [Iteration Goals](#iteration-goals)
 * [Iteration Roles](#iteration-roles)
@@ -14,7 +13,16 @@
 ---
 
 ## Iteration Goals:
-
+After a half successful 2nd iteration, we learned from our mistakes and so this iteration's main goal will be:
+* **Frontend**:
+ * Finish Renovation-Page V2 properly - GoogleMap box with directions to location, assigned team, tools needed and more.
+ * Add the functionality to Add/Edit Renovations
+ * Home Page - Donation via Paypal & Isracard, Image Slideshow showing selected photos by admin and also Organization Ads
+* **Backend**:
+ * Setup website to use SSL & HTTPS.
+ * Add 'forgot password' option.
+ * Implement Website Notifications - Application wide notifications and Per user notifications
+ * Data Export & Import -  Pull and calculate relevant data (such as statistics), Exporting to external file and, if neccessary, Import data from Excel file.
 
 ## Iteration Roles:
 * Ihab & Netanel as the Backend development team.
@@ -31,7 +39,16 @@
 
 
 ## Accumulated Completion Points:
+HTTPS & SSL - Points: 8 
+Password Reset - Points: 21 
+Renovation page V2 - Points: 13
+Implement Website Notifications - Points: 13
+Add/Edit Renovation Project - Points: 21
+Home Page - Points: 8 
+Data Export & Import - Points: 8
 
+**Total: 92**
+**Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
 
 ## Reference to Diagrams:
 > None for now.
