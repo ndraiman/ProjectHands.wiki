@@ -39,16 +39,16 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 
 
 ## Accumulated Completion Points:
-HTTPS & SSL - Points: 8 
-Password Reset - Points: 21 
-Renovation page V2 - Points: 13
-Implement Website Notifications - Points: 13
-Add/Edit Renovation Project - Points: 21
-Home Page - Points: 8 
-Data Export & Import - Points: 8
+* HTTPS & SSL - Points: 8 
+* Password Reset - Points: 21 
+* Renovation page V2 - Points: 13
+* Implement Website Notifications - Points: 13
+* Add/Edit Renovation Project - Points: 21
+* Home Page - Points: 8 
+* Data Export & Import - Points: 8
 
 **Total: 92**
-**Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
+* **Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
 
 ## Reference to Diagrams:
 > None for now.
