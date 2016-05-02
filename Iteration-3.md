@@ -1,0 +1,42 @@
+# Adding Some Meat
+
+### Table of Contents
+* [Iteration Goals](#iteration-goals)
+* [Iteration Roles](#iteration-roles)
+* [Iteration Current Tasks](#iteration-current-tasks)
+* [Screenshots before Iteration](#screenshots-before-iteration)
+* [Screenshots after Iteration](#screenshots-after-iteration)
+* [Accumulated Completion Points](#accumulated-completion-points)
+* [Reference to Diagrams](#reference-to-diagrams)
+* [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
+* [Iteration Conclusion](#iteration-conclusion)
+
+---
+
+## Iteration Goals:
+
+
+## Iteration Roles:
+* Ihab & Netanel as the Backend development team.
+* Ruby & Dan as the Frontend development team.
+
+## Iteration Current Tasks:
+* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+-+ASM%22)
+* [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=%5B%22Iteration%202%20-%20ASM%22%5D) - Visual Issues Board
+
+## Screenshots before Iteration
+
+
+## Screenshots after Iteration
+
+
+## Accumulated Completion Points:
+
+
+## Reference to Diagrams:
+> None for now.
+
+## Team Meetings / User feedback / Weekly Summaries:
+
+
+## Iteration Conclusion:
