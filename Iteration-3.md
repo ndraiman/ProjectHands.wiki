@@ -21,8 +21,8 @@
 * Ruby & Dan as the Frontend development team.
 
 ## Iteration Current Tasks:
-* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+2+-+ASM%22)
-* [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=%5B%22Iteration%202%20-%20ASM%22%5D) - Visual Issues Board
+* [Open Issues](https://github.com/Nexxado/ProjectHands/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Iteration+3%22)
+* [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=%5B%22Iteration%203%22%5D) - Visual Issues Board
 
 ## Screenshots before Iteration
 [![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration3/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration3/issues-pre-iteration.png)
