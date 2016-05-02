@@ -20,7 +20,7 @@ To start please check the Sign-In Process below.
 ### Sign-In Process
 To Sign-In please open the following URL:
 
-http://project-hands.azurewebsites.net/#/home
+http://projecthands.azurewebsites.net/signup
 
 1. Find join us in the upper right corner then click it 
 2. Fill your basic details in the form then click submit
@@ -31,7 +31,7 @@ http://project-hands.azurewebsites.net/#/home
 ### Log-In Process
 To Log-In please open the following URL:
 
-http://project-hands.azurewebsites.net/#/home
+http://projecthands.azurewebsites.net/login
 
 1. Find User Log-In at the upper right corner 
 2. Fill your username and password that you registered with
