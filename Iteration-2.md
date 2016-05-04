@@ -50,7 +50,10 @@ With those feature in place, the client will be able to start seeing some advanc
 ** Completed: 39 **
 
 ## Reference to Diagrams:
-> None for now.
+
+**Login Sequence **
+
+[![post-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration2/loginSequence.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration2/loginSequence.png)
 
 ## Team Meetings / User feedback / Weekly Summaries:
 
