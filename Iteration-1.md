@@ -9,6 +9,7 @@
 * [Accumulated Completion Points](#accumulated-completion-points)
 * [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
+* [Code Review](#code-review)
 
 ---
 
@@ -59,3 +60,9 @@ The rest of the iteration will focus on:
 * Created Unit-Tests for both Frontend and Backend
 
 Still need to fix remaining bugs and add additional functionality in the upcoming iterations.
+
+## Code Review
+* Netanel Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/44)
+* Ihab Zhaika - [issue](https://github.com/Nexxado/ProjectHands/issues/45)
+* Dan Draiman - [issue]()
+* Ruby Lichtenstein - [issue]()
