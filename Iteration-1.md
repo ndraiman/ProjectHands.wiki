@@ -65,4 +65,4 @@ Still need to fix remaining bugs and add additional functionality in the upcomin
 * Netanel Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/44)
 * Ihab Zhaika - [issue](https://github.com/Nexxado/ProjectHands/issues/45)
 * Dan Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/46)
-* Ruby Lichtenstein - issue
+* Ruby Lichtenstein - [issue](https://github.com/Nexxado/ProjectHands/issues/47)
