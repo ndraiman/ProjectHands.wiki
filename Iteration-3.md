@@ -50,6 +50,8 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 **Total: 92**
 * **Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
 
+** Completed: **
+
 ## Reference to Diagrams:
 > None for now.
 
@@ -57,3 +59,9 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 
 
 ## Iteration Conclusion:
+* Implemented Backend's password reset and forgot password routes
+* Redone the entire homepage
+* Implemented Website Notifications using Socket.IO
+* Website forces HTTPS & uses Azure's SSL certificate (will change if client chooses custom domain)
+* Did **NOT** finish:
+    * Data export & import - will be moved to next iteration.
