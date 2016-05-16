@@ -6,7 +6,6 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Accumulated Completion Points](#accumulated-completion-points)
-* [Reference to Diagrams](#reference-to-diagrams)
 * [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
 
@@ -36,7 +35,7 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 [![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration3/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration3/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
-
+[![post-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration3/issues-post-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration3/issues-post-iteration.png)
 
 ## Accumulated Completion Points:
 * HTTPS & SSL - Points: 8 
@@ -52,8 +51,6 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 
 ** Completed: **
 
-## Reference to Diagrams:
-> None for now.
 
 ## Team Meetings / User feedback / Weekly Summaries:
 
