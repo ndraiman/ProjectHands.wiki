@@ -42,14 +42,14 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 * Password Reset - Points: 21 
 * Renovation page V2 - Points: 13
 * Implement Website Notifications - Points: 13
-* Add/Edit Renovation Project - Points: 21
+* Add/Edit Renovation Project - Points: 8
 * Home Page - Points: 8 
 * Data Export & Import - Points: 8
 
-**Total: 92**
+**Total: 79**
 * **Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
 
-** Completed: **
+**Completed: 63**
 
 
 ## Team Meetings / User feedback / Weekly Summaries:
@@ -59,6 +59,8 @@ After a half successful 2nd iteration, we learned from our mistakes and so this 
 * Implemented Backend's password reset and forgot password routes
 * Redone the entire homepage
 * Implemented Website Notifications using Socket.IO
+* Done Renovation Page V2
 * Website forces HTTPS & uses Azure's SSL certificate (will change if client chooses custom domain)
 * Did **NOT** finish:
     * Data export & import - will be moved to next iteration.
+    * Add/Edit Renovation Project
