@@ -24,7 +24,7 @@
 * [HuBoard](https://huboard.com/Nexxado/ProjectHands/#/?milestone=%5B%22Iteration%204%22%5D) - Visual Issues Board
 
 ## Screenshots before Iteration
-
+[![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration4/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration4/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
 
