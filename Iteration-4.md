@@ -40,13 +40,16 @@
 
 
 ## Accumulated Completion Points:
-*  - Points:  
-*  - Points:
-*  - Points:
-**Total: 79**
-* **Note:** It seems much, but some of the work was done in Iteration 2 and will be continued this iteration.
+* Change Email - Points: 8
+* Login Troubleshooting - Points: 8
+* Picture Upload and Share - Points: 21
+* Advanced Chat Features - Points: 13
+* Add/Edit Renovation Project - Points: 8
+* Statistics Page - Points: 13
+* Data Export and Import - Points: 8
 
-**Completed: 63**
+**Total: 79**
+
 ## Reference to Diagrams:
 > None for now.
 
