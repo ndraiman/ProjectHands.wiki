@@ -54,6 +54,54 @@
 > None for now.
 
 ## Team Meetings / User feedback / Weekly Summaries:
+### Mid-Iteration meeting after client meeting.
+We will take a more simplistic approach for the rest of the project - cancels planned features, polish current features.
 
+<u>**In Detail:**</u>
+
+* Regular user will **not have a dashboard** 
+    * accessible pages:
+        * Home page
+        * Renovation page
+        * Profile page - via username in toolbar
+* Signup
+    * no need for ID
+    * phone number needed
+    * Addiotional details - according to Google Docs.
+* Team Identification will be done using team name (to be decided: hebrew or hashed)
+* Forms
+    * Access to Insurance form
+    * Access granted by admin
+* Renovation page
+    * RSVP via simple button
+    * Chat side-bar
+    * Main Info:
+        * Renovation Phases
+        * Team members
+        * Pinned Messages
+    * Secondary:
+        * Assignments
+        * Required Tools - assignable
+        * Map
+    * Phases
+        * Managers:
+            * pre-renovation - Apartment needs to be checked
+            * whats decided? to renovate or not?
+            * Notify social worker
+            * Assign a team
+        * Volunteers:
+            * Team Leader visits apartment for planning
+            * Preperations
+            * the renovation itself
+            * team leader can add additional phases as required.
+* Statistics Tables
+    * Headers for each table will be stored in the database
+    * Tables types and information according to existing Excel docs
+* Home page
+    * "About Us"
+    * Management info - such as Founder, CEO etc
+        * Picture
+        * Role
+        * Name
 
 ## Iteration Conclusion:
