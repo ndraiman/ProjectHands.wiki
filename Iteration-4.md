@@ -50,6 +50,11 @@
 
 **Total: 79**
 
+**Completed: 42**
+
+* Low completion is due to client meeting mid-iteration, resulting in a change of focus on other issues and the addition 
+of new issues
+
 ## Reference to Diagrams:
 > None for now.
 
@@ -105,3 +110,6 @@ We will take a more simplistic approach for the rest of the project - cancels pl
         * Name
 
 ## Iteration Conclusion:
+Change of priority on several major features resulting from the client meeting.
+
+those will be taken care of in the next iteration which will span half the time (1 week) of regular iterations 
