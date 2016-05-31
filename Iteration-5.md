@@ -1,4 +1,4 @@
-# Some Needed Features
+# Clean Up and Touch Ups
 ### Table of Contents
 * [Iteration Goals](#iteration-goals)
 * [Iteration Roles](#iteration-roles)
