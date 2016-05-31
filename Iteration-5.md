@@ -13,6 +13,17 @@
 ---
 
 ## Iteration Goals:
+* **Frontend**:
+ * RSVP feature for each Renovation
+ * Finishing up Home page
+ * Profile page for each volunteer
+ * Add/Edit Renovation
+ * Statistics page UI
+ * Login Troubleshooting UI
+* **Backend**:
+ * Changing Email
+ * Statistics API
+ * User Managment - Admin
 
 ## Iteration Roles:
 * Ihab & Netanel as the Backend development team.
@@ -29,6 +40,17 @@
 
 
 ## Accumulated Completion Points:
+* RSVP feature for each Renovation - Points: 13
+* Finishing up Home page - Points: 13
+* Profile page for each volunteer - Points: 13
+* Add/Edit Renovation - Points: 21
+* Statistics page UI - Points: 13
+* Login Troubleshooting UI - Points: 8
+* Changing Email - Points: 8
+* Statistics API - Points: 13
+* User Managment - Admin - Points: 13
+
+**Total: 115**
 
 ## Reference to Diagrams:
 > None for now.
