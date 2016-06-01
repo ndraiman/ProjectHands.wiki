@@ -3,7 +3,7 @@
 * Manuals
   * [User Manual](https://github.com/Nexxado/ProjectHands/wiki/User-Manual)
   * [Developers Manual](https://github.com/Nexxado/ProjectHands/wiki/Developers-Manual)
-  * [Server API Doc](https://github.com/Nexxado/ProjectHands/wiki/Server-API-Doc)
+  * [**Server API Doc**](https://github.com/Nexxado/ProjectHands/wiki/Server-API-Doc)
 * [Inception](https://github.com/Nexxado/ProjectHands/wiki/Inception)
 * [SRS](https://github.com/Nexxado/ProjectHands/wiki/SRS)
 * [SDS](https://github.com/Nexxado/ProjectHands/wiki/SDS)
