@@ -469,7 +469,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 | Status  | Response |
 |---|---|
-| 200 |  {isRSVP: boolean, renovation: {addr: {}, created: date, updated: date, date: date, tasks: [{name: username, ... }], ...} |
+| 200 |  {isRSVP: boolean, renovation: {addr: {}, created: date, updated: date, date: date, tasks: [{name: username, ... }], ...}} |
 | 400 |  {errMessage: "No renovation matches the address"} |
 | 500 | {errMessage: "Failed to get renovation info"} |
 
