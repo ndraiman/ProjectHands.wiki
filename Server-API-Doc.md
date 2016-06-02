@@ -389,8 +389,8 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ### Upload Photos
 
-You need to use Upload Service
-npm lib - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
+You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
+
 #### Request
 
 | Method | Url |
@@ -399,16 +399,16 @@ npm lib - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
 
 | Type  | Params | Values |
 |---|---|---|
-| data  |file        |the photo you want to upload   |
-| data  |album_key   |the album you want to upload the file to |
+| data  |file        | string   |
+| data  |album_key   | string   |
 
 #### Response
 
 | Status  | Response |
 |---|---|
 |200   | {album_key: string, file_id: string, web_link: string} |
-|400   | Error massage  : "Error: missing album_key"|
-|400   | Error massage  : "Error: missing file"|
+|400   | Error massage  : "Error: missing album_key"            |
+|400   | Error massage  : "Error: missing file"                 |
 
 ### Delete Photos
 
@@ -420,13 +420,14 @@ npm lib - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
 
 | Type  | Params | Values |
 |---|---|---|
-|   |   |   |
+|body   | file_id  | string    |
 
 #### Response
 
 | Status  | Response |
 |---|---|
-|   |   |
+|200   | Ok  |
+|500   | "Error: file did not deleted" |
 
 ---
 
@@ -440,14 +441,14 @@ npm lib - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
 
 | Type  | Params | Values |
 |---|---|---|
-|   |   |   |
+|query |album   | string  |
 
 #### Response
 
 | Status  | Response |
 |---|---|
-|   |   |
-
+|200   | [{album_key: string, file_id: string, web_link: string},...]  |
+|500   | "Error: INTERNAL_SERVER_ERROR" |
 ---
 
 ---
