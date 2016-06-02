@@ -399,7 +399,7 @@ You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/
 
 | Type  | Params | Values |
 |---|---|---|
-| data  |file        | string   |
+| data  |file        | File     |
 | data  |album_key   | string   |
 
 #### Response
