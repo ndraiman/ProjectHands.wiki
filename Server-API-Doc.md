@@ -389,8 +389,6 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ### Upload Photos
 
-You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/ng-file-upload)
-
 #### Request
 
 | Method | Url |
@@ -399,16 +397,15 @@ You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/
 
 | Type  | Params | Values |
 |---|---|---|
-| data  |file        | File     |
-| data  |album_key   | string   |
+| FILES | file        | File     |
+| BODY  |album_key   | string   |
 
 #### Response
 
 | Status  | Response |
 |---|---|
 |200   | {album_key: string, file_id: string, web_link: string} |
-|400   | Error massage  : "Error: missing album_key"            |
-|400   | Error massage  : "Error: missing file"                 |
+|400   | {errMessage: "Error: file not saved"}  |
 
 ### Delete Photos
 
@@ -420,14 +417,14 @@ You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/
 
 | Type  | Params | Values |
 |---|---|---|
-|body   | file_id  | string    |
+| BODY | file_id  | string    |
 
 #### Response
 
 | Status  | Response |
 |---|---|
-|200   | Ok  |
-|500   | "Error: file did not deleted" |
+|200   | {success: true}  |
+|500   | {errMessage: "Error: file did not deleted"} |
 
 ---
 
@@ -441,14 +438,15 @@ You need to use Upload Service - [ng-file-upload](https://www.npmjs.com/package/
 
 | Type  | Params | Values |
 |---|---|---|
-|query |album   | string  |
+| QUERY | album   | string  |
 
 #### Response
 
 | Status  | Response |
 |---|---|
 |200   | [{album_key: string, file_id: string, web_link: string},...]  |
-|500   | "Error: INTERNAL_SERVER_ERROR" |
+|500   | {errMessage: "Couldn't find album"} |
+
 ---
 
 ---
