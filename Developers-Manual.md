@@ -51,7 +51,7 @@ Files Included:
 
 1. [Turn on the Drive API and create client_secret.json](https://developers.google.com/drive/v3/web/quickstart/nodejs#step_1_turn_on_the_api_name)
 
-2. The first time you run the sample, it will prompt you to authorize access:
+2. The first time you run the server, it will prompt you to authorize access:
 
    a. Browse to the provided URL in your web browser.
       If you are not already logged into your Google account, you will be prompted to log in. If you are logged into
