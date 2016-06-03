@@ -43,7 +43,32 @@ Files Included:
 1. database.test.js  :  Provides the tests to the mongo.js ,  auth.js utils
 2. server.test.js    :  Provides the tests for the basic server functionality such loading express and vendor libraries
 
+##Client side
 
+###Photos 
+
+####Setup google drive
+
+1. [Turn on the Drive API and create client_secret.json](https://developers.google.com/drive/v3/web/quickstart/nodejs#step_1_turn_on_the_api_name)
+
+2. The first time you run the sample, it will prompt you to authorize access:
+
+   a. Browse to the provided URL in your web browser.
+      If you are not already logged into your Google account, you will be prompted to log in. If you are logged into
+      multiple Google accounts, you will be asked to select one account to use for the authorization.
+
+   b. Click the Accept button.
+
+   c. Copy the code you're given, paste it into the command-line prompt, and press Enter.
+
+
+####Photos directive
+
+You need to specify the album you want to add photos to
+
+```<photos album="user@123.com"></photos>```
+
+ 
 #Compilation & Running
 
 #Checking
