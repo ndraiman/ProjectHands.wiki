@@ -402,15 +402,17 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 | Type  | Params | Values |
 |---|---|---|
-| FILES | file        | File     |
-| BODY  |album_key   | string   |
+| files | file        | File     |
+| BODY  |album   | string   |
 
 #### Response
 
 | Status  | Response |
 |---|---|
-|200   | {album_key: string, file_id: string, web_link: string} |
-|400   | {errMessage: "Error: file not saved"}  |
+|200   | {album: string, file_id: string, web_link: string} |
+|400   | {errMessage: "Error: missing album"}  |
+|400   | {errMessage: "Error: missing file"}  |
+|500   | {errMessage: "Error: file not saved"}  |
 
 ### Delete Photos
 
@@ -418,18 +420,18 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 | Method | Url |
 |---|---|
-| POST | /api/photos/delete |
+| DELETE | /api/photos/delete |
 
 | Type  | Params | Values |
 |---|---|---|
-| BODY | file_id  | string    |
+| QUERY | file_id  | string    |
 
 #### Response
 
 | Status  | Response |
 |---|---|
 |200   | {success: true}  |
-|500   | {errMessage: "Error: file did not deleted"} |
+|500   | {errMessage: "Error: file not deleted"} |
 
 ---
 
@@ -449,7 +451,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 | Status  | Response |
 |---|---|
-|200   | [{album_key: string, file_id: string, web_link: string},...]  |
+|200   | [{album: string, file_id: string, web_link: string},...]  |
 |500   | {errMessage: "Couldn't find album"} |
 
 ---
