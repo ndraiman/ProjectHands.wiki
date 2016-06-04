@@ -614,7 +614,7 @@ Updates a user's RSVP status for a renovation.
 
 | Method | Url |
 |---|---|
-| POST | /api/user/get_info/:email |
+| GET | /api/user/get_info/:email |
 
 | Type  | Params | Values |
 |---|---|---|
@@ -796,7 +796,7 @@ Approve a user to join Project Hands
 
 | Method | Url |
 |---|---|
-| DELETE | /api/team/delete/:name |
+| DELETE | /api/team/delete/:teamName |
 
 | Type  | Params | Values |
 |---|---|---|
