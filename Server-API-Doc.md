@@ -12,6 +12,8 @@
     * [Authenticate User Action](#authenticate-user-action)
     * [Forgot Password](#forgot-password)
     * [Reset Password](#reset-password)
+    * [Change Email](#change-email)
+    * [Change Email Request](#change-email-request)
 * [**Chat**](#chat)
     * [Get Chat History](#chat-history)
 * [**Status**](#Status)
