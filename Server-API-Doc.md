@@ -255,6 +255,50 @@ Server assigns action id to request according to passed param
 
 ---
 
+### Change Email
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET| /api/auth/changeEmail/:token |
+
+| Type  | Params | Values |
+|---|---|---|
+|  PARAMS | token | String |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | redirect to /login |
+| 400 | redirect to /result/error/Error has accord , please  try again |
+| 400 | redirect to /result/error/invalid token |
+
+---
+
+### Change Email Request
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/auth/changeEmailRequest|
+
+| Type  | Params | Values |
+|---|---|---|
+|  BODY | oldEmail| String |
+|  BODY | newEmail| String |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | redirect to /login |
+| 400 | redirect to /result/error/Wrong Email |
+
+---
+
 ---
 
 ## Chat
