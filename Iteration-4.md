@@ -8,6 +8,7 @@
 * [Accumulated Completion Points](#accumulated-completion-points)
 * [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
+* [Code Review](#code-review)
 
 ---
 
@@ -118,3 +119,6 @@ Main Conclusions:
 * Renovation Page will be redesigned
 * Signup form will be adjusted to mirror the current google docs
 * more details in the metting summary above.
+
+## Code Review
+* Ihab Zhaika - [issue](https://github.com/Nexxado/ProjectHands/issues/67)
