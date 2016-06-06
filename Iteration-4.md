@@ -122,3 +122,4 @@ Main Conclusions:
 
 ## Code Review
 * Ihab Zhaika - [issue](https://github.com/Nexxado/ProjectHands/issues/67)
+* Netanel Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/68)
