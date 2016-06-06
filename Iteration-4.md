@@ -6,7 +6,6 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Accumulated Completion Points](#accumulated-completion-points)
-* [Reference to Diagrams](#reference-to-diagrams)
 * [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
 
@@ -55,8 +54,6 @@
 * Low completion is due to client meeting mid-iteration, resulting in a change of focus on other issues and the addition 
 of new issues
 
-## Reference to Diagrams:
-> None for now.
 
 ## Team Meetings / User feedback / Weekly Summaries:
 ### Mid-Iteration meeting after client meeting.
@@ -110,6 +107,14 @@ We will take a more simplistic approach for the rest of the project - cancels pl
         * Name
 
 ## Iteration Conclusion:
-Change of priority on several major features resulting from the client meeting.
+Change of priority on several major features resulting from the client meeting
 
 those will be taken care of in the next iteration which will span half the time (1 week) of regular iterations 
+
+Main Conclusions:
+
+* Advanced Chat Features - added 'whos online' list, canceled private messages
+* a Volunteer will not have a dashboard and will have access only to his team upcoming renovation project.
+* Renovation Page will be redesigned
+* Signup form will be adjusted to mirror the current google docs
+* more details in the metting summary above.
