@@ -8,7 +8,7 @@
 * [SRS](https://github.com/Nexxado/ProjectHands/wiki/SRS)
 * [SDS](https://github.com/Nexxado/ProjectHands/wiki/SDS)
   * [Risk Management](https://github.com/Nexxado/ProjectHands/wiki/Risk-Management)
-* [Iterations](https://github.com/Nexxado/ProjectHands/wiki/Iterations)
+* Iterations
   * [0 - ZFR](https://github.com/Nexxado/ProjectHands/wiki/Iteration-0)
   * [1 - MVP](https://github.com/Nexxado/ProjectHands/wiki/Iteration-1)
   * [2 - ASM](https://github.com/Nexxado/ProjectHands/wiki/Iteration-2)
