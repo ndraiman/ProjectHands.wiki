@@ -52,9 +52,20 @@
 
 **Total: 115**
 
-## Reference to Diagrams:
-> None for now.
-
-## Team Meetings / User feedback / Weekly Summaries:
+**Completed: 102**
 
 ## Iteration Conclusion:
+We completed almost all of the iteration's tasks, including other tasks that came up during the iteration, such as:
+* [Frontend] Team Management - ADMIN
+* [Frontend] User Management - ADMIN
+* [Backend] Team Management - ADMIN
+* [Backend] User Management - ADMIN
+* Create Server Routes for Renovations
+
+We did **not** complete the following:
+* Statistic Page - moved to next iteration due to statistics API not available yet
+* Server Routes for Renovation Edit - created during this iteration and moved to the next due to renovation page not being ready yet.
+
+In conclusion we made alot of progress this iteration.
+
+Next iteration will focus on implementing the few missing features, fixing bugs and if there's time some UX.
