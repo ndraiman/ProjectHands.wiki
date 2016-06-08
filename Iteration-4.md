@@ -124,3 +124,4 @@ Main Conclusions:
 * Ihab Zhaika - [issue](https://github.com/Nexxado/ProjectHands/issues/67)
 * Netanel Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/68)
 * Ruby Lichtenstein - [issue](https://github.com/Nexxado/ProjectHands/issues/70)
+* Dan Draiman - [issue](https://github.com/Nexxado/ProjectHands/issues/78)
