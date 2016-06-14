@@ -1,4 +1,4 @@
-# Clean Up and Touch Ups
+# UX & Bug Fixes
 ### Table of Contents
 * [Iteration Goals](#iteration-goals)
 * [Iteration Roles](#iteration-roles)
