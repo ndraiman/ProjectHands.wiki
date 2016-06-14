@@ -16,3 +16,4 @@
   * [4 - SNF](https://github.com/Nexxado/ProjectHands/wiki/Iteration-4)
   * [5 - CUTU](https://github.com/Nexxado/ProjectHands/wiki/Iteration-5)
   * [6 - Title](https://github.com/Nexxado/ProjectHands/wiki/Iteration-6)
+  * [7 - UX & Bug Fixes](https://github.com/Nexxado/ProjectHands/wiki/Iteration-7)
