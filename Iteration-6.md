@@ -6,8 +6,6 @@
 * [Screenshots before Iteration](#screenshots-before-iteration)
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Accumulated Completion Points](#accumulated-completion-points)
-* [Reference to Diagrams](#reference-to-diagrams)
-* [Team Meetings / User feedback / Weekly Summaries](#team-meetings--user-feedback--weekly-summaries)
 * [Iteration Conclusion](#iteration-conclusion)
 
 ---
@@ -32,9 +30,5 @@
 [![post-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration6/issues-post-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration6/issues-post-iteration.png)
 
 ## Accumulated Completion Points:
-
-## Reference to Diagrams
-
-## Team Meetings / User feedback / Weekly Summaries
 
 ## Iteration Conclusion:
