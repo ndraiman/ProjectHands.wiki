@@ -29,6 +29,7 @@
 [![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration6/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration6/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
+[![post-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration6/issues-post-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration6/issues-post-iteration.png)
 
 ## Accumulated Completion Points:
 
