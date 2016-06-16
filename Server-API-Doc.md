@@ -23,9 +23,12 @@
     * [Import Data](#import-data)
     * [Export Data](#export-data)
 * [**Photos**](#photos)
-    * [Upload Photos](#upload-photos)
-    * [Delete Photos](#delete-photos)
-    * [Get Album Data](#get-album-data)
+    * [Home Page Photos](#home-page-photos)
+        *[Upload](#upload)
+        *[Get](#Get)
+        *[Delete](#delete)
+    * [Renovation Photos](#renovation-photos)
+    * [Profile Picture](#profile-picture)
 * [**Renovations**](#renovations)
     * [Get Renovation Info](#get-renovation-info)
     * [Get All Renovations](#get-all-renovations)
@@ -427,7 +430,198 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ## Photos
 
-### Upload Photos
+### Home page photos
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/photos/homeUpload|
+
+| Type  | Params | Values |
+|---|---|---|
+| FILES | file    | File     |
+| BODY  | album   | string   |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {album: string, file_id: string, web_link: string} |
+|400   | {errMessage: "Error: missing album"}  |
+|400   | {errMessage: "Error: missing file"}  |
+|500   | {errMessage: "Error: file not saved"}  |
+
+### Delete Photos
+
+#### Request
+
+| Method | Url |
+|---|---|
+| DELETE | /api/photos/homeDelete|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | file_id  | string    |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {success: true}  |
+|500   | {errMessage: "Error: file not deleted"} |
+
+---
+
+### Get Album Data
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/photos/homeGet|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | album   | string  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | [{album: string, file_id: string, web_link: string},...]  |
+|500   | {errMessage: "Couldn't find album"} |
+
+
+
+### Renovation photos
+
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/photos/renoUpload|
+
+| Type  | Params | Values |
+|---|---|---|
+| FILES | file    | File     |
+| BODY  | album   | string   |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {album: string, file_id: string, web_link: string} |
+|400   | {errMessage: "Error: missing album"}  |
+|400   | {errMessage: "Error: missing file"}  |
+|500   | {errMessage: "Error: file not saved"}  |
+
+### Delete Photos
+
+#### Request
+
+| Method | Url |
+|---|---|
+| DELETE | /api/photos/renoDelete|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | file_id  | string    |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {success: true}  |
+|500   | {errMessage: "Error: file not deleted"} |
+
+---
+
+### Get Album Data
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/photos/renoGet|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | album   | string  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | [{album: string, file_id: string, web_link: string},...]  |
+|500   | {errMessage: "Couldn't find album"} |
+
+
+
+### Profile picture
+ 
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/photos/profileUpload|
+
+| Type  | Params | Values |
+|---|---|---|
+| FILES | file    | File     |
+| BODY  | album   | string   |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {album: string, file_id: string, web_link: string} |
+|400   | {errMessage: "Error: missing album"}  |
+|400   | {errMessage: "Error: missing file"}  |
+|500   | {errMessage: "Error: file not saved"}  |
+
+### Delete Photos
+
+#### Request
+
+| Method | Url |
+|---|---|
+| DELETE | /api/photos/profileDelete|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | file_id  | string    |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | {success: true}  |
+|500   | {errMessage: "Error: file not deleted"} |
+
+---
+
+### Get Album Data
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/photos/profileGet|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | album   | string  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+|200   | [{album: string, file_id: string, web_link: string},...]  |
+|500   | {errMessage: "Couldn't find album"} |
+
 
 #### Request
 
