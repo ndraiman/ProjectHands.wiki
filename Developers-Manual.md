@@ -70,7 +70,7 @@ You need to specify the album you want to add photos to
 
 You need to specify the role "teamLead" can uplaod and delete photos  
 
-''' <photos-renovation album="user@1231.com" role="teamLead"></photos-renovation>'''
+```<photos-renovation album="user@1231.com" role="teamLead"></photos-renovation>```
 
  
 #Compilation & Running
