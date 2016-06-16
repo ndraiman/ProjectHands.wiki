@@ -26,6 +26,10 @@
     * [Home Page Photos](#home-page-photos)
     * [Renovation Photos](#renovation-photos)
     * [Profile Picture](#profile-picture)
+* [**Home**](#home)
+    * [Upload Ad](#upload-ad)
+    * [Delete Ad](#delete-ad)
+    * [Get Ads](#get-ads)
 * [**Renovations**](#renovations)
     * [Get Renovation Info](#get-renovation-info)
     * [Get All Renovations](#get-all-renovations)
@@ -626,6 +630,73 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ---
 
+---
+
+### Home
+
+#### Upload Ad
+
+##### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/home/upload|
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | title     | string   |
+| BODY | content   | string   |
+
+##### Response
+
+| Status  | Response |
+|---|---|
+|200   | {_id: string, title: string, content: string} |
+|400   | {errMessage: "Error: missing title"}  |
+|400   | {errMessage: "Error: missing content"}  |
+|500   | {errMessage: "Error: ad not saved"}  |
+
+#### Delete Ad
+
+##### Request
+
+| Method | Url |
+|---|---|
+| DELETE | /api/home/delete|
+
+| Type  | Params | Values |
+|---|---|---|
+| QUERY | id  | string    |
+
+##### Response
+
+| Status  | Response |
+|---|---|
+|200   | {success: true}  |
+|500   | {errMessage: "Error: ad not deleted"} |
+
+---
+
+#### Get Ads
+
+##### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/home/ads|
+
+| Type  | Params | Values |
+|---|---|---|
+|   |     |    |
+
+##### Response
+
+| Status  | Response |
+|---|---|
+|200   | [{_id: string, title: string, content: string},...]  |
+|500   | {errMessage: "Couldn't find ads"} |
+
+---
 ---
 
 ## Renovations
