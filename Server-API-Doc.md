@@ -432,7 +432,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ### Home page photos
 
-#### Request
+#### Upload Photos
+
+##### Request
 
 | Method | Url |
 |---|---|
@@ -443,7 +445,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 | FILES | file    | File     |
 | BODY  | album   | string   |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -452,9 +454,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |400   | {errMessage: "Error: missing file"}  |
 |500   | {errMessage: "Error: file not saved"}  |
 
-### Delete Photos
+#### Delete Photo
 
-#### Request
+###### Request
 
 | Method | Url |
 |---|---|
@@ -464,7 +466,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | file_id  | string    |
 
-#### Response
+###### Response
 
 | Status  | Response |
 |---|---|
@@ -473,9 +475,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ---
 
-### Get Album Data
+#### Get Home Photos Data
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -485,7 +487,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | album   | string  |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -496,8 +498,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ### Renovation photos
 
+#### Upload Photos
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -508,7 +511,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 | FILES | file    | File     |
 | BODY  | album   | string   |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -517,9 +520,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |400   | {errMessage: "Error: missing file"}  |
 |500   | {errMessage: "Error: file not saved"}  |
 
-### Delete Photos
+#### Delete Renovation Photo
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -529,7 +532,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | file_id  | string    |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -538,9 +541,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ---
 
-### Get Album Data
+#### Get Renovation Photos Data
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -550,7 +553,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | album   | string  |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -560,9 +563,10 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 
 ### Profile picture
- 
 
-#### Request
+#### Upload Profile Picture
+
+##### Request
 
 | Method | Url |
 |---|---|
@@ -573,7 +577,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 | FILES | file    | File     |
 | BODY  | album   | string   |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -582,9 +586,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |400   | {errMessage: "Error: missing file"}  |
 |500   | {errMessage: "Error: file not saved"}  |
 
-### Delete Photos
+#### Delete Profile Picture
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -594,7 +598,7 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | file_id  | string    |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
@@ -603,9 +607,9 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 
 ---
 
-### Get Album Data
+#### Get Profile Picture Data
 
-#### Request
+##### Request
 
 | Method | Url |
 |---|---|
@@ -615,73 +619,13 @@ Endpoints regarding ProjectHands' Referral Receiving Status
 |---|---|---|
 | QUERY | album   | string  |
 
-#### Response
+##### Response
 
 | Status  | Response |
 |---|---|
 |200   | [{album: string, file_id: string, web_link: string},...]  |
 |500   | {errMessage: "Couldn't find album"} |
 
-
-#### Request
-
-| Method | Url |
-|---|---|
-| POST | /api/photos/uploads |
-
-| Type  | Params | Values |
-|---|---|---|
-| FILES | file    | File     |
-| BODY  | album   | string   |
-
-#### Response
-
-| Status  | Response |
-|---|---|
-|200   | {album: string, file_id: string, web_link: string} |
-|400   | {errMessage: "Error: missing album"}  |
-|400   | {errMessage: "Error: missing file"}  |
-|500   | {errMessage: "Error: file not saved"}  |
-
-### Delete Photos
-
-#### Request
-
-| Method | Url |
-|---|---|
-| DELETE | /api/photos/delete |
-
-| Type  | Params | Values |
-|---|---|---|
-| QUERY | file_id  | string    |
-
-#### Response
-
-| Status  | Response |
-|---|---|
-|200   | {success: true}  |
-|500   | {errMessage: "Error: file not deleted"} |
-
----
-
-### Get Album Data
-
-#### Request
-
-| Method | Url |
-|---|---|
-| GET | /api/photos/album |
-
-| Type  | Params | Values |
-|---|---|---|
-| QUERY | album   | string  |
-
-#### Response
-
-| Status  | Response |
-|---|---|
-|200   | [{album: string, file_id: string, web_link: string},...]  |
-|500   | {errMessage: "Couldn't find album"} |
 
 ---
 
