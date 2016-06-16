@@ -62,11 +62,15 @@ Files Included:
    c. Copy the code you're given, paste it into the command-line prompt, and press Enter.
 
 
-####Photos directive
+####Photos directives
 
 You need to specify the album you want to add photos to
 
 ```<photos album="user@123.com"></photos>```
+
+You need to specify the role "teamLead" can uplaod and delete photos  
+
+''' <photos-renovation album="user@1231.com" role="teamLead"></photos-renovation>'''
 
  
 #Compilation & Running
