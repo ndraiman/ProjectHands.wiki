@@ -59,7 +59,7 @@ Files Included:
 Access using `process.env.[variable name]`
 
 * PORT - used by server host to determine the port the server will run on.
-* EMAIL - server's email account to be used to send email for sign-ups and password/email changes
+* EMAIL_ADDR - server's email account to be used to send email for sign-ups and password/email changes
 * EMAIL_PASS - server's email account password
 * MONGODB_URL - MongoDB url including account name and password, format: `mongodb://[account name]:[password]@[server address and port]/[database name]`
 * SESSION_SECRET - secret used to encrypt sessions
