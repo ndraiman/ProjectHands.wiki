@@ -7,6 +7,7 @@
 * [Screenshots after Iteration](#screenshots-after-iteration)
 * [Accumulated Completion Points](#accumulated-completion-points)
 * [Iteration Conclusion](#iteration-conclusion)
+* [Project Summary](#project-summary)
 
 ---
 
@@ -58,3 +59,14 @@ Improve the website's User Experience and fix any bugs found.
   * Updated developer's manual with additional information
   * Changes the website overall style
   * Made the website more responsive
+
+---
+
+# Project Summary
+
+## [Team Spirit](https://youtu.be/hTWKbfoikeg?t=55s)
+
+
+## Development Process
+
+## Project Reflection
