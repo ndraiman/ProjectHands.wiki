@@ -11,8 +11,7 @@
 ---
 
 ## Iteration Goals:
-* **Frontend**:
-* **Backend**:
+Improve the website's User Experience and fix any bugs found.
 
 ## Iteration Roles:
 * Ihab & Netanel as the Backend development team.
@@ -28,5 +27,34 @@
 ## Screenshots after Iteration
 
 ## Accumulated Completion Points:
+* Server routes for renovation edit - Points: 21
+* Profile page fixes - Points: 13
+* Home page fixes - Points: 13
+* Code Cleanup - Points: 13
+* Home page content - Points: 13
+* Statistics Data - Points: 13
+* Search Engine Optimizations (SEO) - Points: 8
+* Status page integration - Points: 13
+* Organization's Google Account - Points: 13
+* Dashboard finishing touches - Points: 21
+
+**Total: 141**
+
+**Completed: 141**
 
 ## Iteration Conclusion:
+* Completed:
+  * created Server routes for editing renovations
+  * Profile page bug fixes
+  * Home page bug fixes
+  * Code Cleanup
+  * Created JSON file containing initial home page content 
+  * Contacted Client and retrieved required statistics data for production
+  * Added site title & description as part of Search Engine Optimizations
+  * Integrated status page into home page
+  * Created the Organization's Google Account to hold all the API keys
+  * Removed redundant dashboard features that were canceled
+* Additionally:
+  * Updated developer's manual with additional information
+  * Changes the website overall style
+  * Made the website more responsive
