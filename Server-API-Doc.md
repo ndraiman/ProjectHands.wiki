@@ -35,17 +35,38 @@
     * [Get All Renovations](#get-all-renovations)
     * [Create Renovation](#create-renovation)
     * [Renovation RSVP](#renovation-rsvp)
+    * Renovation Tools
+        * [Add Tool](#add-tool)
+        * [Assign Tool](#assign-tool)
+        * [Unassign Tool](#unassign-tool)
+        * [Delete Tool](#delete-tool)
+    * Renovation Tasks
+        * [Add Task](#add-task)
+        * [Assign Task](#assign-task)
+        * [Finished Task](#finished-task)
+        * [Edit Task](#edit-task)
+        * [Delete Task](#delete-task)
+    * Renovation Pinned Messages
+        * [Add Pinned Message](#add-pinned-message)
+        * [Edit Pinned Message](#edit-pinned-message)
+        * [Delete Pinned Message](#delete-pinned-message)
+    * Renovation Stages
+        * [Add Renovation Stage](#add-renovation-stage)
+        * [Update Renovation Stage](#update-renovation-stage) 
 * [**Users**](#users)
-    * [Get User Info](#get-user-info)
+    * [Get User Full Info](#get-user-full-info)
+    * [Get User Basic Info](#get-user-basic-info)
     * [Get All Users](#get-all-users)
     * [Get All Sign-ups](#get-all-sign-ups)
     * [Approve User](#approve-user)
     * [Delete User](#delete-user)
     * [Update User Role](#update-user-role)
+    * [Update User Data](#update-user-data)
 * [**Teams**](#teams)
     * [Create Team](#create-team)
     * [Delete Team](#delete-team)
     * [Get All Teams](#get-all-teams)
+    * [Get Team](#get-team)
     * [Add Members](#add-members)
     * [Remove Members](#remove-members)
     * [Assign To Renovation](#assign-to-renovation)
@@ -811,11 +832,408 @@ Updates a user's RSVP status for a renovation.
 
 ---
 
+### Add Tool
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/add_tool |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | tool  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to add tool"} |
+
+---
+
+### Assign Tool
+User assigns himself to bring tool
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/assign_tool |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | tool  | object  |
+| BODY | email  | string  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or tool"} |
+| 400 | {errMessage: "User does not exists"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to assign tool"} |
+
+---
+
+### Unassign Tool
+User Unassigns himself from bringing a tool
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/unassign_tool |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | tool  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or tool"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to unassign tool"} |
+
+---
+
+### Delete Tool
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/delete_tool |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | tool  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or tool"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to delete tool"} |
+
+---
+
+### Add Task
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/add_task |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | task  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or task"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to add task"} |
+
+---
+
+### Assign Task
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/assign_task |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | task  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or task"} |
+| 400 | {errMessage: "User does not exists"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to assign task"} |
+
+---
+
+### Finished Task
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/done_task |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | task  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or task"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to mark task as done"} |
+
+---
+
+### Edit Task
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/edit_task |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | task  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or task"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to edit task"} |
+
+---
+
+### Delete Task
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/delete_task |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | task  | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or task"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to delete task"} |
+
+---
+
+### Add Pinned Message
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/add_pinned |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | pinned | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or pinned message"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to create new pinned message"} |
+
+---
+
+### Edit Pinned Message
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/edit_pinned |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | pinned | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or pinned message"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to edit pinned message"} |
+
+---
+
+### Delete Pinned Message
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/delete_pinned |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | pinned | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or pinned message"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to delete pinned message"} |
+
+---
+
+### Add Renovation Stage
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/add_stage |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | stage | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or pinned message"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to add new renovation stage"} |
+
+---
+
+### Update Renovation Stage
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/renovation/update_stage |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | city  | String  |
+| BODY | street  | String  |
+| BODY | num  | int  |
+| BODY | stage | object  |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "No renovation matches the address"} |
+| 400 | {errMessage: "Invalid renovation address or pinned message"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find renovation"} |
+| 500 | {errMessage: "Failed to update renovation stage"} |
+
+---
+
 ---
 
 ## Users
 
-### Get User Info
+### Get User Full Info
 
 #### Request
 
@@ -832,6 +1250,31 @@ Updates a user's RSVP status for a renovation.
 | Status  | Response |
 |---|---|
 | 200 | {email: "", name: "", role: "", ...} |
+| 400 | {errMessage: "Invalid user email"} |
+| 400 | {errMessage: "User does not exists"} |
+| 401 | {errMessage: "Error: User is not logged in"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find user"} |
+
+---
+
+### Get User Basic Info
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/user/basic/:email |
+
+| Type  | Params | Values |
+|---|---|---|
+| PARAMS | email | String |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {email: "", name: "", phone: ""} |
 | 400 | {errMessage: "Invalid user email"} |
 | 400 | {errMessage: "User does not exists"} |
 | 401 | {errMessage: "Error: User is not logged in"} |
@@ -953,7 +1396,7 @@ Approve a user to join Project Hands
 | Type  | Params | Values |
 |---|---|---|
 | BODY | email | String |
-| BODY | newRole | String
+| BODY | newRole | String |
 
 #### Response
 
@@ -966,6 +1409,35 @@ Approve a user to join Project Hands
 | 403 | {errMessage: "Not Allowed"} |
 | 500 | {errMessage: "Failed to find user"} |
 | 500 | {errMessage: "Failed to change user role"} |
+
+---
+
+### Update User Data
+
+#### Request
+
+| Method | Url |
+|---|---|
+| POST | /api/user/update |
+
+| Type  | Params | Values |
+|---|---|---|
+| BODY | email | String |
+| BODY | name | String |
+| BODY | phone | String |
+| BODY | role | String |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | {success: true} |
+| 400 | {errMessage: "Please Provide all required fields"} |
+| 400 | {errMessage: "User does not exists"} |
+| 401 | {errMessage: "Error: User is not logged in"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to find user"} |
+| 500 | {errMessage: "Failed to update user data"} |
 
 ---
 
@@ -1041,6 +1513,29 @@ Approve a user to join Project Hands
 | Status  | Response |
 |---|---|
 | 200 | [{name: "", manager: "", members: []}, {...}, ...] |
+| 401 | {errMessage: "Error: User is not logged in"} |
+| 403 | {errMessage: "Not Allowed"} |
+| 500 | {errMessage: "Failed to get teams"} |
+
+---
+
+### Get Team
+
+#### Request
+
+| Method | Url |
+|---|---|
+| GET | /api/team/get_team/:teamName |
+
+| Type  | Params | Values |
+|---|---|---|
+| PARAMS  |  teamName | String |
+
+#### Response
+
+| Status  | Response |
+|---|---|
+| 200 | [{name: "", manager: "", members: []}] |
 | 401 | {errMessage: "Error: User is not logged in"} |
 | 403 | {errMessage: "Not Allowed"} |
 | 500 | {errMessage: "Failed to get teams"} |
