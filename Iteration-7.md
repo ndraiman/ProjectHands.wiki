@@ -26,6 +26,7 @@ Improve the website's User Experience and fix any bugs found.
 [![pre-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration7/issues-pre-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration7/issues-pre-iteration.png)
 
 ## Screenshots after Iteration
+[![post-iteration-issues](https://github.com/Nexxado/ProjectHands/blob/master/documents/iteration7/issues-post-iteration.png)](https://github.com/Nexxado/ProjectHands/raw/master/documents/iteration7/issues-post-iteration.png)
 
 ## Accumulated Completion Points:
 * Server routes for renovation edit - Points: 21
