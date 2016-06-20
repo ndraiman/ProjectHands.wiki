@@ -123,6 +123,8 @@ You need to specify the role "teamLead" can upload and delete photos
  
 # Compilation & Running
 1. Make sure MongoDB server is running
+2. Setup your server environment variables as listed [above](#environment-variables)
+3. Upload to the server your Drive API files: `client_secret.json` & `drive-nodejs-creds.json` - [more info](https://developers.google.com/drive/v3/web/quickstart/nodejs)
 2. use `npm start` to start the server
   * `npm run debug` run server with debug messages
 
