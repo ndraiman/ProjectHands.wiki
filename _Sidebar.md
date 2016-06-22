@@ -17,3 +17,4 @@
   * [5 - CUTU](https://github.com/Nexxado/ProjectHands/wiki/Iteration-5)
   * [6 - FMF](https://github.com/Nexxado/ProjectHands/wiki/Iteration-6)
   * [7 - UX & Bug Fixes](https://github.com/Nexxado/ProjectHands/wiki/Iteration-7)
+  * [8 - Post Course](https://github.com/Nexxado/ProjectHands/wiki/Iteration-8)
