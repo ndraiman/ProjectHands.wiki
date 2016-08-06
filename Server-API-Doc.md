@@ -860,7 +860,7 @@ Mark a renovation as finished
 
 | Method | Url |
 |---|---|
-| GET | /api/renovation/finish|
+| POST | /api/renovation/finish|
 
 | Type  | Params | Values |
 |---|---|---|
